@@ -5,5 +5,6 @@
 * [x] Replace expected with actual
 * [x] unify markdownDir and targetMarkdownDir 
 * [ ] combine all files related to writing together into write.js, then write.ts
-* [ ] save images to gitHub
+* [ ] verify/fix save images to gitHub
+* [ ] Remove blank lines
 
