@@ -1,0 +1,3 @@
+- Jekyll processes all files with display = true for directories specified in [https://github.com/hackforla/website/pull/3476](https://github.com/hackforla/website/pull/3476) which includes \_guide-pages
+ - See [https://github.com/hackforla/website/pull/3476](https://github.com/hackforla/website/pull/3476) for info on how TOC works
+ - \_layout/guides.html is used as a template for the HTML
