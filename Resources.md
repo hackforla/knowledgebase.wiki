@@ -50,6 +50,8 @@
 5.  [<span style='font-size:1.09em'>Figma Design Link for Guide Pages Redesign</span>](https://www.figma.com/file/Jz8KoGTBIxdx9jRxBWrEsF/Guides-Team-Figma?node-id=127%3A4278)
 6.  [<span style='font-size:1.09em'>Figjam flowchart</span>](https://www.figma.com/file/mczWg3oQqaBZiAl2OSV7rE/Website-Publication-Workflow)
 7.  [<span style='font-size:0.95em'>DR: Use an existing add on converter called Docs to Markdown</span>](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown)
+8. List of Tools can be found on [Admin wiki Tools](https://github.com/hackforla/admin/wiki/tools)
+9. List of Program Areas can be found on [hack for LA website projects page](https://www.hackforla.org/projects/)
 
 ## Past Issues
 
