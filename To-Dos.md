@@ -7,4 +7,6 @@
 * [ ] combine all files related to writing together into write.js, then write.ts
 * [ ] verify/fix save images to gitHub
 * [ ] Remove blank lines
+* [ ] Fix table showing blank content
+
 
