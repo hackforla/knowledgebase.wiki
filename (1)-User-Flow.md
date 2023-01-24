@@ -1,6 +1,10 @@
-New Document is ready for production
+# Reviewer Determines New Document is Ready for Production
 
-1. Role: Review Committee member
+Role: Review Committee member
+
+Note: URLs listed below are not implemented
+
+Log in to system (https://hackforla.org/knowledgebase)
 
 Opens record for new document in Knowledgebase Postgres database that stores KB info about google docs
 
