@@ -5,6 +5,9 @@ Role: Review Committee member
 Note: URLs listed below are not implemented
 
 Log in to system (https://hackforla.org/knowledgebase)
+Select Add next to GDocs.  Screen shot:
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/32078396/214390404-2e619249-2875-42e0-94bf-354aaf8bc989.png">
+
 
 Opens record for new document in Knowledgebase Postgres database that stores KB info about google docs
 
