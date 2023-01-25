@@ -8,5 +8,4 @@
 * [ ] verify/fix save images to gitHub
 * [ ] Remove blank lines
 * [ ] Fix table showing blank content
-
-
+* [ ] Add Topics to Knowledgebase tables for gdoc
