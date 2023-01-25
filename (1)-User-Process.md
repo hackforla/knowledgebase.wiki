@@ -1,10 +1,18 @@
-# Reviewer Determines New Document is Ready for Production
+# Reviewer Approves New Document
 
 Role: Review Committee member
 
 Note: URLs listed below are not implemented
 
-## Manually enter info into Knowledgebase System
+## Overview
+After a reviewer reads and approves a Google document, the reviewer
+1. moves the document to a Google directory with add/update privileges for reviewers only to protect it from being updated
+2. enters metadata about the document into the Knowledge Base system.  
+* If a record already exists for the Google ID of the doc, the reviewer updates the status of the record to Prod. 
+* If no record exists, the reviewer creates a new record and specifies the metadata, including Google ID, slug (end part of URL), and status (Prod)
+3. triggers document to be converted to markup and uploaded to the GH-PAGES branch.  The reviewer may have to press a button to do the upload after saving the file.  As an enhancement, this would be done as part of saving the file. 
+
+## Specifics
 
 1. Open document.  Copy the id from the URL.  The id is the string after "document/d/" and before the next /.  For instance, if the URL is https://docs.google.com/document/d/1xbSEeJ/edit#heading=h.bhu3xwabsivh then the id will be 1xbSEeJ.
 1. Log in to system (https://hackforla.org/knowledgebase)
@@ -15,49 +23,6 @@ Note: URLs listed below are not implemented
 
 ## Enhancements
 
-1. Opens record for new document in Knowledgebase Postgres database that stores KB info about google docs
-
-Phase 2A: Adds record, manually enters info on doc including id/ created in step 1
-
-Phase 2B: Selects from list of unpublished documents in specified google dir with certain tags
-
-Adds Filter Topic data to the KB database
-        
-
-HackForLA filter on guides
-
-
-
-
-
-Django Admin Screen for publishing a new document:
-
-Phase 2A
-
-Google DOC ID  [        ]
-
-Title                     [       ]
-
-HackForLA Slug [       ]
-
-Practice Area     [       ]
-
-Tools                  [       ]
-
-…
-
-[ Publish ] =>
-
-
-Phase 2B
-
-List of unpublished documents
-
-
-Clicks "Publish" or "Save / Publish Later" - if select Publish =>
-generates markdown
-
-copies to github
-
-triggers new build
-
+* Automatically populate Knowledgebase with metadata when a Google document is created
+* Create Google Docs plugin to open up Knowledgebase for an opened Google Document
+* Add non-automatic filters to Django Admin UI for Knowledgebase
