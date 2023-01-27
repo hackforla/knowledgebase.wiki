@@ -1,5 +1,3 @@
-# History
-
 Phase 1
 * [Issue created in website repository](https://github.com/hackforla/website/issues/2978)
 * Technology evaluation round 1 - Google App Script selected
