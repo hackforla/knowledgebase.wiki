@@ -1,49 +1,25 @@
 # Design Configuration
 Coming soon
 
-# Phase 1 - Close to Completion
-## Overview
-* All local
-* Fork website repo, clone to local
-* Set up and configure script
-* Run script
-* reads google docs and converts
-* writes to local website git dir
-* Manually create a pull request
-
-## Process Flow Detail Phase 1
-
-* Run jekyll to create initial version of website
-* Fetch all GoogleDocs (as JSON)  in specified folder and subfolders recursively
-* Create GoogleDocObjs from GoogleDocs.  GoogleDocsObj has the same structure as JSON with additional methods and attributes
-  * Derive a list of markdown elements from each GoogleDocsObj
-  * Create markdown from markdown elements using existing npmjs package "toMarkdown"
-  * Post processing
-    * Derive frontmatter
-    * Combine frontmatter and markdown
-    * remove blank lines
-    * Derive filename from Google Docs description and append "-gdoc" (so that git will ignore if website is derived directly in git).
-    * Write file to specified website directory or github (v2) or google doc (could have)
 
 
-## Phase 2 - Coding not started
+# Components (all in Phase 1)
 
-Phase 2 Components
+* (80%) Gdoc2MD Node Script: converts Google Docs to Markdown - writes to specified GitHub location or local folder.  Uses gdoc metadata from Knowledgebase Server.
+* (80%) Knowledgebase UI Server - stores metadata for the Google Docs (gets input from 1c and 2)
+* (Not started) Gdoc2MD API node server
+  * converts gdocs to md in configured folder using UI Knowledgebase Server to determine which branch to publish to (or to write locally).  Potentially Phase 1 would need to manually enter the URL unless I can figure out a way to add the URL to the Knowledgebase UI. 
+* Github Website Repository
+* Local file system with website for development
+ 
+Integration Enhancements
 
-* Deploy:
-  * Node Server 
-    * convert Google Docs to Markdown (using code from phase 1)
-    * write either to Github or deployment server
-    * write Google Doc basic info to database
-* UI Server (Django? React / Node ?) to enter custom data for the database
-  * updates markdown generated in 2a/b
-  * Database to store metadata for the Google Docs (gets input from 1c and 2)
-  * h4la website server - converts to markdown  (gets input from 1b and 3)
-* Apps Scripts (Apps Script handles the deployment):
-* Apps Script Web Hook - listen for Google Doc changes and call Node server
-* Simple Apps Script to execute a URL that brings up the record for the current document 
+* Gdocs App Scripts to Knowledgebase - add in provides option to update gdoc metadata for the displayed gdoc
+* Gdocs App Script Web Hook to Knowledgebase - listen for Google Doc changes and call Node s
+* Gdocs App Script to Knowledge Base: add in to execute a URL that brings up the record for the current document 
 
-### Phase 2 Process Flow
+
+# Draft: System Flow
 
 * Browser: Enter URL that calls Node Server => 
 * Node Server:
@@ -63,7 +39,30 @@ Option B - write to deployment server
 
 - Before Jekyll is run, write to directory used as source for Jekyll on deployment
 
-## Phase 3 - autorun - not started
+## Draft: Autorun - not started
 Options
-* Google Docs hook
-* Scheduled batch jobs
+Google Docs hook
+Scheduled batch jobs
+
+## Draft: Phase 1
+* All local
+* Fork website repo, clone to local
+* Set up and configure script
+* Run script
+* reads google docs and converts
+* writes to local website git dir
+* Manually create a pull request
+
+## Draft: GDoc2MD - how it works
+
+* Run jekyll to create initial version of website
+* Fetch all GoogleDocs (as JSON)  in specified folder and subfolders recursively
+* Create GoogleDocObjs from GoogleDocs.  GoogleDocsObj has the same structure as JSON with additional methods and attributes
+  * Derive a list of markdown elements from each GoogleDocsObj
+  * Create markdown from markdown elements using existing npmjs package "toMarkdown"
+  * Post processing
+    * Derive frontmatter
+    * Combine frontmatter and markdown
+    * remove blank lines
+    * Derive filename from Google Docs description and append "-gdoc" (so that git will ignore if website is derived directly in git).
+    * Write file to specified website directory or github (v2) or google doc (could have)
