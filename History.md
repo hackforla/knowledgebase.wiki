@@ -1,7 +1,7 @@
 # History
 
 Phase 1
-* Issue created in website repository
+* [Issue created in website repository](https://github.com/hackforla/website/issues/2978)
 * Technology evaluation round 1 - Google App Script selected
 * Pilot developed
 * Reminders Google Doc created for using as a test for converter
