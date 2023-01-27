@@ -13,5 +13,5 @@ author/volunteer info - people depot,  be stored in same db as people depot?
     - Review Status (Draft, In Revision, Ready for Review, In Review, Published)
     - Branch (Production, Review, None) 
 * Security
-  - MVP: Developers can read, reviewers can add, update, and delete 
-  - Enhancement: Authors can update and add, excluding records with values "Published" or "Production"
+  - MVP: Authors can read, reviewers can add, update, and delete 
+  - Enhancement: Authors can archive, update and add, excluding records with values "Published" or "Production"
