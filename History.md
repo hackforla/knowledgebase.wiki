@@ -1,11 +1,8 @@
-Phase 1
+Phase 1 (obsoleted in Phase 2)
+* Reminders Google Doc created for using as a test for converter
 * Issues created in "website" repository, listed [here](https://github.com/hackforla/knowledgebase/wiki/Resources#past-issues) 
 * Technology evaluation round 1 - Google App Script selected
-* Pilot developed
-* Reminders Google Doc created for using as a test for converter
-* New repository created to store code and Wiki (this repository)
-* Proof of concept code checked in to GitHub to convert Reminders
-* Code further developed
+* Pilot developed, then code checked in to [this repository](https://github.com/ethanstrominger/gdocs2md-google-app-sscript)
 
 Phase 2 - Technology Changed
 * Technology evaluation round 2, including storing metadata in a database.  Instead of Google App Script:
