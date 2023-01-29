@@ -1,5 +1,5 @@
 Phase 1 (obsoleted in Phase 2)
-* Reminders Google Doc created for using as a test for converter saved [here](https://drive.google.com/drive/folders/1Ih54JrtQR6TgIsHG7FHE7HHqVJWk_WVx)
+* HackForLA guide on [How to Set and Delete Reminders in Slack](https://drive.google.com/drive/folders/1Ih54JrtQR6TgIsHG7FHE7HHqVJWk_WVx) 
 * Issues created in "website" repository, listed [here](https://github.com/hackforla/knowledgebase/wiki/Resources#past-issues) 
 * Technology evaluation round 1 - Google App Script selected
 * Pilot developed, then code checked in to [this repository](https://github.com/ethanstrominger/gdocs2md-google-app-sscript)
