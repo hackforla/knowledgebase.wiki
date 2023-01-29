@@ -1,5 +1,5 @@
 Phase 1 (obsoleted in Phase 2)
-* Reminders Google Doc created for using as a test for converter
+* Reminders Google Doc created for using as a test for converter saved [here](https://drive.google.com/drive/folders/1Ih54JrtQR6TgIsHG7FHE7HHqVJWk_WVx)
 * Issues created in "website" repository, listed [here](https://github.com/hackforla/knowledgebase/wiki/Resources#past-issues) 
 * Technology evaluation round 1 - Google App Script selected
 * Pilot developed, then code checked in to [this repository](https://github.com/ethanstrominger/gdocs2md-google-app-sscript)
@@ -11,6 +11,7 @@ Phase 2 - Technology Changed
   * Django for frontend and backend for Google Doc metadata
   * Django for calling node script to convert Google Doc 
 * Code, design, and Wiki documentation further developed
+* Google documents created for testing converting documents with different formatting here
 * Docker scripts created
 * See Home page for links to design, requirements, status, and more
 
