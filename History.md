@@ -9,14 +9,13 @@ Phase 1 (obsoleted in Phase 2)
 Phase 2 - Technology Changed
 * Technology evaluation round 2, including storing metadata in a database.  Instead of Google App Script:
   * npm packages evaluated
-    * gdoc2md clear winner - fully developed, in production, and
+    * gdoc2md clear winner - robust, satisfies all requirements
   * Node server for conversion
     * uses gdocs2md npm package as a base
   * Django for frontend and backend for Google Doc metadata
   * Django for calling node script to convert Google Doc 
-* Code, design, and Wiki documentation further developed
+* Wiki documentation created for prioritized requirements, technical design, and more (see [Home Page](/Home)
 * Google documents created for testing converting documents with different formatting here
 * Docker scripts created
-* See Home page for links to design, requirements, status, and more
 
 
