@@ -1,8 +1,3 @@
-# Design Configuration
-Coming soon
-
-
-
 # Components (all in Phase 1)
 
 * (80%) Gdoc2MD Node Script: converts Google Docs to Markdown - writes to specified GitHub location or local folder.  Uses gdoc metadata from Knowledgebase Server.
