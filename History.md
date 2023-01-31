@@ -7,13 +7,7 @@ Phase 1 (obsoleted in Phase 2)
   * HackForLA guide on [How to Set and Delete Reminders in Slack](https://drive.google.com/drive/folders/1Ih54JrtQR6TgIsHG7FHE7HHqVJWk_WVx) identified to use as an example guide for converting to markdown
 
 Phase 2 - Technology Changed
-* Technology evaluation round 2, including storing metadata in a database.  Instead of Google App Script:
-  * npm packages evaluated
-    * gdoc2md clear winner - robust, satisfies all requirements
-  * Node server for conversion
-    * uses gdocs2md npm package as a base
-  * Django for frontend and backend for Google Doc metadata
-  * Django for calling node script to convert Google Doc 
+* Technology evaluation round 2, including storing metadata in a database.  Switch from Apps Script to Node script based on existing npm package.
 * Wiki documentation created for prioritized requirements, technical design, resources, and more (see [Home Page](./Home))
 * Google documents created for testing converting documents with different formatting here
 * Docker scripts created
