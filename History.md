@@ -14,7 +14,7 @@ Phase 2 - Technology Changed
     * uses gdocs2md npm package as a base
   * Django for frontend and backend for Google Doc metadata
   * Django for calling node script to convert Google Doc 
-* Wiki documentation created for prioritized requirements, technical design, resources, and more (see [Home Page](/Home))
+* Wiki documentation created for prioritized requirements, technical design, resources, and more (see [Home Page](../Home))
 * Google documents created for testing converting documents with different formatting here
 * Docker scripts created
 
