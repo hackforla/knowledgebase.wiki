@@ -6,14 +6,14 @@
 - Where store account and password info?
 - What review and testing is needed before launching?
 
-### Generate a personal GitHub token
+### Generate a personal GitHub token (one time)
 
 This is required if you want to write the markdown to GitHub.  You can also write markdown to local files, which can be a repo.
 
 - Open [Settings=>Developer Settings=>Personal Tokens](https://github.com/settings/tokens) in GitHub
 - [Generate](https://github.com/settings/tokens/new) a classic GitHub token for your github account with repository privileges 
 - Select `public_repo` for scope
-- Copy the token after it is created - you won't be able to copy it once you navigate away from the create token screen.
+- Copy the token after it is created - you won't be able to copy it once you navigate away from the create token screen.  You will use it when creating a .env file.
 
 ### Google Account and Cloud Project Setup (one time)
 
