@@ -1,7 +1,3 @@
-
-
-
-
 ## Setup for Script to Convert Google Doc to Markdown
 ### Decisions Needed
 
@@ -24,7 +20,7 @@ GOOGLE_OAUTH_CLIENT_ID
 GOOGLE_OAUTH_CLIENT_SECRET
 GOOGLE_DOCS_TOKEN
 
-# Changes to Build Process (each build)
+### Changes to Build Process (each build)
 Currently a Jekyll site is created using Github Pages.  In order to add this utility as part of the build, the site will be deployed using Github Customized Workflow.  The customized workflow will 
 check if token expired. if token expired:
 * generates new token using refresh_token
@@ -32,5 +28,66 @@ check if token expired. if token expired:
 * write markdown from Google docs to _guide-pages dir
 * start a server with an API  to process incremental changes
 
-# Web Hook
-A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.
+## Web Hook
+A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.  This has not yet been implemented.
+
+## Local Django Server Setup
+### Prerequisites
+
+python
+postgres
+python IDE (pycharm or vscode recommended)
+postgres IDE (for example, DBVisualizer)
+
+### One Time Set up:
+
+1. Install PostGres
+1. Fork repository in github
+1. Clone fork
+1. From terminal:
+
+```
+python3 -m venv venv
+source ./activate.sh
+pip install -r requirements.txt
+```
+
+### Start Server
+
+1. Start Postgres
+1. From terminal:
+
+```
+source ./start-dev.sh
+```
+
+or
+
+```
+./start-dev.sh
+```
+
+### Activate Python when you open terminal
+
+If you need to open the terminal for other reasons than running start-dev.sh, you can manually run:
+
+```
+source ./activate.sh
+```
+
+### Modifying Schema
+
+1. Modify models.py.
+1. Kill server started with ./start-dev.sh
+1. `./start-dev.sh` will automatically migrate.
+
+### Regenerating Migration Scripts
+
+1. Kill server started with ./start-dev.sh
+1. From postgres using postgres db: `delete from django_migrations where app='knowledgebase'
+1. From postgres IDE: drop any tables that begin with postgres
+1. Remove knowledgebase/migrations directory using gui or with command `rm -rf knowledgebase/migrations`
+1. `./start-dev.sh` will automatically regenerate migrate scripts.
+1. localhost:8000/admin
+1. Log in with admin for username and password
+1. Populate Gdoc table, set Google ID to `1rGLToDtbpnhKtkIcdcVQA3N3hWbyKFEs_BUmuD90VaE`
