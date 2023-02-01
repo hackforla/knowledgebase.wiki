@@ -1,3 +1,10 @@
+## Pending
+* List of Practice Areas
+* FYI: Plan on moving everything from issues-2978 folder to Feature Branches/Knowledgebase folder
+* Privilege to Move files between above two folders
+* Privilege to Upload into either of above folders
+## Completed
+
 * Review Process Flow
 * Review Wiki
 * Modify https://github.com/hackforla/website/issues/2978 to delete all content and point to this repo
