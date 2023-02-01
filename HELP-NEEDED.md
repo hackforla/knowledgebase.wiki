@@ -7,3 +7,5 @@ Anyone interested or skilled in these areas:
 * Django / Routing
 * HTML/CSS
 * Docker
+
+See [Status and To Dos] for information on some tasks. 
