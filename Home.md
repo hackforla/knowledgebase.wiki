@@ -8,5 +8,4 @@ created for testing converting documents with different formatting
 * [Technical Design Wiki](./Technical:-Design-and-Status)
 * Code in [this repository](../) (same as Wiki)
 * [Resources Wiki](./Resources)
-* [Competitive Analysis] - NodeJS+gdoc2md package vs Google App Script * [Simple Google documents](https://drive.google.com/drive/folders/1UmI4Y-Pb3X0GLwcrOFOUR__dmkrjQudj)
-
+* [Competitive Analysis](https://docs.google.com/spreadsheets/d/1btnjbQ8RaQywU9sSLR-665NnLcaM9aed3zoCAo4xOKo) - NodeJS+gdoc2md package vs Google App Script 
