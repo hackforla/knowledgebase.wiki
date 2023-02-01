@@ -11,5 +11,6 @@ Phase 2 - Technology Changed
 
 * Wiki documentation created for prioritized requirements, technical design, resources, and more (see [Home Page](./Home)).
 * Google documents created for testing converting documents with different formatting [here](https://drive.google.com/drive/folders/1UmI4Y-Pb3X0GLwcrOFOUR__dmkrjQudj).
+* Coding status organized by components tracked [here](./Technical%3A-Components-and-Component-Status-%28needs-updating%29)
 
 
