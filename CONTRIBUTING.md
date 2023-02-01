@@ -1,1 +1,3 @@
-See [Deployment Wiki](/Technical:-Deployment-(outdated))
+See 
+* [Deployment Wiki](/Technical:-Deployment-(outdated))
+* [HELP NEEDED](/Technical:-HELP-NEEDED)
