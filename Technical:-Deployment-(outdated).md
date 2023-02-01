@@ -1,10 +1,16 @@
-# Decisions Needed
+
+
+
+
+## Setup for Script to Convert Google Doc to Markdown
+### Decisions Needed
+
 - Google Account to use for reading guides stored in Google Drive?  
 - Github account used for committing to hackforla repository?
 - Where store account and password info?
 - What review and testing is needed before launching?
 
-# Google Account and Cloud Project Setup (one time)
+## Google Account and Cloud Project Setup (one time)
 
 See [Create Google Cloud Project Credentials and Token With Script](https://docs.google.com/document/d/1G8wdmTtayEgsVu4F9KdqvGLq_F4Xxecs9dDv17IAER0/edit#heading=h.jg7pw39gg92s)
 
