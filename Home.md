@@ -5,5 +5,5 @@ Information on this project is organized as follows:
 * Code in [this repository](../) (same as Wiki)
 * Prioritized [requirements Wiki](./Requirements)
 * [Resources Wiki](./Resources)
-* Google documents created for testing converting documents with different formatting [here](https://drive.google.com/drive/folders/1UmI4Y-Pb3X0GLwcrOFOUR__dmkrjQudj)
-
+* [Simple Google documents](https://drive.google.com/drive/folders/1UmI4Y-Pb3X0GLwcrOFOUR__dmkrjQudj)
+created for testing converting documents with different formatting [here
