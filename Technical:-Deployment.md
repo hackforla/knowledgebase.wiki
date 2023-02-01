@@ -6,7 +6,16 @@
 - Where store account and password info?
 - What review and testing is needed before launching?
 
-## Google Account and Cloud Project Setup (one time)
+### Generate a personal GitHub token
+
+This is required if you want to write the markdown to GitHub.  You can also write markdown to local files, which can be a repo.
+
+- Open [Settings=>Developer Settings=>Personal Tokens](https://github.com/settings/tokens) in GitHub
+- [Generate](https://github.com/settings/tokens/new) a classic GitHub token for your github account with repository privileges 
+- Select `public_repo` for scope
+- Copy the token after it is created - you won't be able to copy it once you navigate away from the create token screen.
+
+### Google Account and Cloud Project Setup (one time)
 
 See [Create Google Cloud Project Credentials and Token With Script](https://docs.google.com/document/d/1G8wdmTtayEgsVu4F9KdqvGLq_F4Xxecs9dDv17IAER0/edit#heading=h.jg7pw39gg92s)
 
@@ -16,17 +25,11 @@ See [Create Google Cloud Project Credentials and Token With Script](https://docs
 - Using the credentials, generate a token
 - Set environmental variables (or SECRETS_ for the following using the credentials and token generated in previous section:
 
+```
 GOOGLE_OAUTH_CLIENT_ID
 GOOGLE_OAUTH_CLIENT_SECRET
 GOOGLE_DOCS_TOKEN
-
-### Changes to Build Process (each build)
-Currently a Jekyll site is created using Github Pages.  In order to add this utility as part of the build, the site will be deployed using Github Customized Workflow.  The customized workflow will 
-check if token expired. if token expired:
-* generates new token using refresh_token
-* stores the new token in an env variable (for production, env variables are stored as secrets)
-* write markdown from Google docs to _guide-pages dir
-* start a server with an API  to process incremental changes
+```
 
 ## Web Hook
 A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.  This has not yet been implemented.
