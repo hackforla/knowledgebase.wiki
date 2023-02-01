@@ -1,9 +1,11 @@
 Information on this project is organized as follows:
 
-* [Technical Design Wiki](./Technical:-Design-and-Status)
-* Sample Google Doc on [How to Set and Delete Reminders in Slack](https://drive.google.com/drive/folders/1Ih54JrtQR6TgIsHG7FHE7HHqVJWk_WVx) identified to use for proof of concept.
-* Code in [this repository](../) (same as Wiki)
 * Prioritized [requirements Wiki](./Requirements)
-* [Resources Wiki](./Resources)
+* [User Flow Wiki](./Process-User-Flow)
 * [Simple Google documents](https://drive.google.com/drive/folders/1UmI4Y-Pb3X0GLwcrOFOUR__dmkrjQudj)
-created for testing converting documents with different formatting [here
+created for testing converting documents with different formatting
+* Sample Google Doc on [How to Set and Delete Reminders in Slack](https://drive.google.com/drive/folders/1Ih54JrtQR6TgIsHG7FHE7HHqVJWk_WVx) identified to use for proof of concept.
+* [Technical Design Wiki](./Technical:-Design-and-Status)
+* Code in [this repository](../) (same as Wiki)
+* [Resources Wiki](./Resources)
+
