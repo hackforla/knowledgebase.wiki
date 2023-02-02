@@ -20,10 +20,12 @@ This is required if you want to write the markdown to GitHub.  You can also writ
 See [Create Google Cloud Project Credentials and Token With Script](https://docs.google.com/document/d/1G8wdmTtayEgsVu4F9KdqvGLq_F4Xxecs9dDv17IAER0/edit#heading=h.jg7pw39gg92s)
 
 - Identify Google Account to be used that has read privileges to the Guides google folder
+
+**Manual Process**
 - Create a Google Cloud project for that Google Account
 - Generate credentials for the project
 - Using the credentials, generate a token
-- Set environmental variables (or SECRETS_ for the following using the credentials and token generated in previous section:
+- Set environmental variables in .env file for the following using the credentials and token generated in previous section:
 
 ```
 GOOGLE_OAUTH_CLIENT_ID
@@ -31,8 +33,21 @@ GOOGLE_OAUTH_CLIENT_SECRET
 GOOGLE_DOCS_TOKEN
 ```
 
+**Automated Process**
+Run ./generate-token.sh (if regenerating token, remove GOOGLE_DOCS_TOKEN variable and if desired, GOOGLE_OAUTH variables
+
 ## Web Hook
 A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.  This has not yet been implemented.
+
+### Install npm packages
+cd utils
+yarn
+cd gdocs2md
+yarn
+cd ../googleoauth2-utils
+yarn
+cd ..
+./generate-markdown-actual.sh (used in test temporarily)
 
 ## Local Django Server Setup
 ### Prerequisites
@@ -50,6 +65,7 @@ postgres IDE (for example, DBVisualizer)
 1. From terminal:
 
 ```
+cd DjangoApisPostgreSQL
 python3 -m venv venv
 source ./activate.sh
 pip install -r requirements.txt
@@ -61,6 +77,7 @@ pip install -r requirements.txt
 1. From terminal:
 
 ```
+cd DjangoApisPostgreSQL
 source ./start-dev.sh
 ```
 
