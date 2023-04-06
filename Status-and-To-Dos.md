@@ -5,12 +5,17 @@ Tasks and bugs are currently tracked below.  Because only one person is working 
 
 * Component - Script for converting Google Doc to Markdown (80% done)
   * [ ] Investigate what provider-link is used for
-  * [ ] combine all files related to writing together into one file
+  * [ ] refactor: combine all files related to writing together into one file
   * [ ] verify/fix save images to gitHub
-  * [ ] Remove blank lines
-  * [ ] Fix table showing blank content
 * Component - Schema (80% done)
-  * [ ] Add Program Area
+  * [ ] Schema
+    * [ ] Add Status
+  * [ ] Seed Data
+    * [ ] Technology - duplicate code from website
+    * [ ] Tools / Frameworks - React, Django, Express
+    * [ ] Program Area
+    * [ ] Practice Area    
+    * [ ] Status
   * [ ] Populate with default data
 * Component - Django Server (started)
   * [ ] Accept Google Doc token as a parameter and use that instead of .env variable
