@@ -1,5 +1,5 @@
 See 
 * [Deployment Wiki](./Technical:-Deployment)
-* [HELP NEEDED](./Technical:-HELP-NEEDED)
+* [HELP NEEDED](./HELP-NEEDED)
 
 Contact Ethan Strominger (GitHub: @ethanstrominger, email: ethanstrominger2@gmail.com, HackForLA Slack: ethanstrominger) if interested in contributing.
