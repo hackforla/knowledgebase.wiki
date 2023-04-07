@@ -1,10 +1,9 @@
-# Reviewer Approves New Document
+# New Document
 
 Role: Review Committee member
 
 Note: URLs listed below are not implemented
 
-## Review
 After a reviewer reads and approves a Google document, the reviewer
 1. moves the document to a Google directory with add/update privileges for reviewers only to protect it from being updated
 2. enters metadata about the document into the Knowledge Base system.  
@@ -13,7 +12,7 @@ After a reviewer reads and approves a Google document, the reviewer
 3. sets Publish flag to true
 4. automatic process converts to markdown and pushes document to gh-pages branch
 
-## Revising
+# Revising
 1. Author copies document to Google directory
 2. Author revises
 3. Author moves to directory for review
