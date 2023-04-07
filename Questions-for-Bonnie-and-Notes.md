@@ -1,8 +1,9 @@
 ## Pending
+* Status update
+  * generates front matter from database
+  * program area seeded
+  * pending: documentation, svg, authorization automatic renewal
 * List of Practice Areas
-* FYI: Plan on moving everything from issues-2978 folder to Feature Branches/Knowledgebase folder
-* Privilege to Move files between above two folders
-* Privilege to Upload into either of above folders
 * Confirm where (currently stored)
   * program area - people depot (currently website)
   * practice area - people depot (could not find)
