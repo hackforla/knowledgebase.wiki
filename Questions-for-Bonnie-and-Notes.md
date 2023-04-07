@@ -19,6 +19,8 @@
       * [Design](https://github.com/hackforla/UI-UX/blob/main/README.md)
   * language - pulled from GitHub 
   * technology - knowledgebase database (will populate a subset of those from website)
+  * Tools
+    We are currently putting together a list of the tools used across all projects, that data is stored in the project.md files but eventually will be available via people depot and via a drop down on https://www.hackforla.org/projects-check/ 
   * author/volunteer info - people depot (currently not stored) - could this be coordinated now?
 
 ## Completed
