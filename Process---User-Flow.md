@@ -4,13 +4,22 @@ Role: Review Committee member
 
 Note: URLs listed below are not implemented
 
-## Overview
+## Review
 After a reviewer reads and approves a Google document, the reviewer
 1. moves the document to a Google directory with add/update privileges for reviewers only to protect it from being updated
 2. enters metadata about the document into the Knowledge Base system.  
 * If a record already exists for the Google ID of the doc, the reviewer updates the status of the record to Prod. 
 * If no record exists, the reviewer creates a new record and specifies the metadata, including Google ID, slug (end part of URL), and status (Prod)
-3. triggers document to be converted to markup and uploaded to the GH-PAGES branch.  The reviewer may have to press a button to do the upload after saving the file.  As an enhancement, this would be done as part of saving the file. 
+3. sets Publish flag to true
+4. automatic process converts to markdown and pushes document to gh-pages branch
+
+## Revising
+1. Author copies document to Google directory
+2. Author revises
+3. Author moves to directory for review
+4. Reviewer reviews and approves
+5. Reviewer moves the document to a Google drive that is protected for reviewers only
+6. Reviewer finds record in knowledgebase for the published version of the document and updates the Google ID to the version to be published
 
 ## Specifics
 
