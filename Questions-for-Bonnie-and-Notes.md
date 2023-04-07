@@ -15,7 +15,8 @@
       * [Product Management](https://github.com/hackforla/product-management/blob/master/README.md)
       * [Revenue (Fundraising and Earned Revenue)](https://github.com/hackforla/revenue/blob/main/README.md)
       * [Software Engineering (Programming)](https://github.com/hackforla/engineering/blob/main/README.md)
-      * [User Interface Design and User Research (UI/UX)](https://github.com/hackforla/UI-UX/blob/main/README.md)
+      * [User Research (UI/UX)](https://github.com/hackforla/UI-UX/blob/main/README.md)
+      * [Design](https://github.com/hackforla/UI-UX/blob/main/README.md)
   * language - pulled from GitHub 
   * technology - knowledgebase database (will populate a subset of those from website)
   * author/volunteer info - people depot (currently not stored) - could this be coordinated now?
