@@ -7,6 +7,15 @@
 * Confirm where (currently stored)
   * program area - people depot (currently website)
   * practice area - people depot (could not find)
+    * see the https://www.hackforla.org/communities-of-practice for current 
+    * See for all
+      * [Data Science](https://github.com/hackforla/data-science/blob/master/README.md)
+      * [Devops (Hosting, Infrastructure and Architecture)](https://github.com/hackforla/ops/blob/master/README.md)
+      * [Marketing](https://github.com/hackforla/engineering/blob/main/README.md)
+      * [Product Management](https://github.com/hackforla/product-management/blob/master/README.md)
+      * [Revenue (Fundraising and Earned Revenue)](https://github.com/hackforla/revenue/blob/main/README.md)
+      * [Software Engineering (Programming)](https://github.com/hackforla/engineering/blob/main/README.md)
+      * [User Interface Design and User Research (UI/UX)](https://github.com/hackforla/UI-UX/blob/main/README.md)
   * language - pulled from GitHub 
   * technology - knowledgebase database (will populate a subset of those from website)
   * author/volunteer info - people depot (currently not stored) - could this be coordinated now?
