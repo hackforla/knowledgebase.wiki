@@ -14,6 +14,7 @@ This is required if you want to write the markdown to GitHub.  You can also writ
 - [Generate](https://github.com/settings/tokens/new) a classic GitHub token for your github account with repository privileges 
 - Select `public_repo` for scope
 - Copy the token after it is created - you won't be able to copy it once you navigate away from the create token screen.  You will use it when creating a .env file.
+- Add or update GITHUB_TOKEN  value in .env in root folder.  If it does not exist, copy .env.EXAMPLE to .env
 
 ### Google Account and Cloud Project Setup (one time)
 
@@ -25,7 +26,7 @@ See [Create Google Cloud Project Credentials and Token With Script](https://docs
 - Create a Google Cloud project for that Google Account
 - Generate credentials for the project
 - Using the credentials, generate a token
-- Set environmental variables in .env file for the following using the credentials and token generated in previous section:
+- Add or update .env in the root directory for credentials and token generated in previous section:
 
 ```
 GOOGLE_OAUTH_CLIENT_ID
