@@ -1,4 +1,11 @@
+## Prerequisites
+- Installed Git, Nosw, python, postgres, python IDE (pycharm or vscode recommended), postgres IDE (for example, DBVisualizer)
+- Knowledgebase cloned or forked
+
+## Knowledgebase 
+
 ## Setup for Script to Convert Google Doc to Markdown
+
 ### Decisions Needed
 
 - Google Account to use for reading guides stored in Google Drive?  
@@ -35,7 +42,7 @@ GOOGLE_DOCS_TOKEN
 ```
 
 **Automated Process**
-Run ./generate-token.sh (if regenerating token, remove GOOGLE_DOCS_TOKEN variable and if desired, GOOGLE_OAUTH variables
+Run ./generate-token.sh (if regenerating token, remove GOOGLE_DOCS_TOKEN variable and if desired, GOOGLE_OAUTH variables)
 
 ## Web Hook
 A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.  This has not yet been implemented.
@@ -50,17 +57,13 @@ yarn
 cd ..
 ./generate-markdown-actual.sh (used in test temporarily)
 
-## Local Django Server Setup
+## Local Django Server and Database Setup
 ### Prerequisites
 
-python
-postgres
-python IDE (pycharm or vscode recommended)
-postgres IDE (for example, DBVisualizer)
 
-### One Time Set up:
+### First Time Set up:
 
-1. Install PostGres
+1. Install and start PostGres
 1. Fork repository in github
 1. Clone fork
 1. From terminal:
@@ -70,7 +73,18 @@ cd DjangoApisPostgreSQL
 python3 -m venv venv
 source ./activate.sh
 pip install -r requirements.txt
+# runs migration on database, creates admin user, and starts server
+./start-dev.sh
 ```
+
+From a second terminal:
+```
+cd DjangoApisPostgreSQL
+./activate.sh
+./populate-seedddata.sh
+```
+
+Since you started the server in the previous step, you can skip the next section.
 
 ### Start Server
 
