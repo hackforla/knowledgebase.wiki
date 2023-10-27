@@ -13,9 +13,21 @@
 - Log into Google with your account or create a Google account to use for development.
 - Identify Google Drive directory that holds the contents of the markdown to be converted.  Copy Google Docs from Website Google Drive (??? URL) if not already done or create your own.  
 - Create a token either manually or using a script.  If you use the script, it will prompt you to create or select a Google Cloud project and it will create the credentials (CLIENT_ID and CLIENT_SECRET).  
-   - Automated process: from bash, run `./generate-google-token.sh`.  It will prompt you to create or select a Google Cloud Project.
+   - Automated process: 
+     - From bash, run `./generate-google-token.sh`.  
+     - You will see an option to "Open in Browser" preceded by ">".  Press Enter.  Google Cloud application will be displayed in a browser.  
+     - If you have never created a Google Project, it will prompt you to create a project.  After you create a project, you will be prompted to create credentials.
+     - If you already have existing projects, it will prompt you to create credentials for the last selected project.  You can select a different one or create a new one. 
+     - When prompted to create a credential, select "Web Application" for application type and press Save.
+     - A screen will be displayed showing client id and client secret.  Keep that window open.
+     - From the bash terminal, you will be prompted to enter client id and client secret. Copy those from the Google credential screen. 
+     - Next, the script will ask you to enable the API.  Again, press Enter to open Enable API screen in browser.
+     - Click through to enable API.
+     - From the bash terminal, you will see a prompt "Press any key to continue".  Press return (other keys won't work!).
+     - Script will prompt you to "Open in my browser" to authorize the API.
    - Manual Process
-     - Create a Google Cloud project
+     **NOTE: Since there is an automated script, detailed steps not provided**
+     - Create or select a Google Cloud project
      - Generate credentials for the project
      - Using the credentials, generate a token
      - Add or update .env in the root directory for credentials and token generated in previous section:
