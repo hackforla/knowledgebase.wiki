@@ -11,8 +11,7 @@
 ### Google Account and Cloud Project Setup (one time)
 
 - Log into Google with your account or create a Google account to use for development.
-- Create a Google Cloud project ??? details
-- Identify Google Drive directory that holds the contents of the markdown to be converted.  Copy files over if not already done.  Account used in previous step must be the same.
+- Identify Google Drive directory that holds the contents of the markdown to be converted.  Copy Google Docs from Website Google Drive (??? URL) if not already done or create your own.  
 - Create a token either manually or using a script.  If you use the script, it will prompt you to create or select a Google Cloud project and it will create the credentials (CLIENT_ID and CLIENT_SECRET).  
    - Automated process: from bash, run `./generate-token.sh`
    - Manual Process
