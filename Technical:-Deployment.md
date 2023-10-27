@@ -41,7 +41,7 @@
 ### Configure Output
 
 #### Option 1 - Write Directly to Website Repo on GitHub
-
+?? Add step for entering user
 - Fork Website repository
 - Generate a personal GitHub token
 - Log into GitHub
