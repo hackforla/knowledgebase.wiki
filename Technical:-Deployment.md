@@ -13,7 +13,7 @@
 - Log into Google with your account or create a Google account to use for development.
 - Identify Google Drive directory that holds the contents of the markdown to be converted.  Copy Google Docs from Website Google Drive (??? URL) if not already done or create your own.  
 - Create a token either manually or using a script.  If you use the script, it will prompt you to create or select a Google Cloud project and it will create the credentials (CLIENT_ID and CLIENT_SECRET).  
-   - Automated process: from bash, run `./generate-token.sh`
+   - Automated process: from bash, run `./generate-google-token.sh`.  It will prompt you to create or select a Google Cloud Project.
    - Manual Process
      - Create a Google Cloud project
      - Generate credentials for the project
