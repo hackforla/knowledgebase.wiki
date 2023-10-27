@@ -1,39 +1,25 @@
 ## Prerequisites
-- Installed Git, Nosw, python, postgres, python IDE (pycharm or vscode recommended), postgres IDE (for example, DBVisualizer)
+- Installed Git, NodeJS, python, postgres, python IDE (pycharm or vscode recommended), postgres IDE (for example, DBVisualizer)
 - Knowledgebase cloned or forked
 
 ## Knowledgebase 
 
 ## Setup for Script to Convert Google Doc to Markdown
 
-### Decisions Needed
-
-- Google Account to use for reading guides stored in Google Drive?  
-- Github account used for committing to hackforla repository?
-- Where store account and password info?
-- What review and testing is needed before launching?
-
-### Generate a personal GitHub token (one time)
-
-This is required if you want to write the markdown to GitHub.  You can also write markdown to local files, which can be a repo.
-
-- Open [Settings=>Developer Settings=>Personal Tokens](https://github.com/settings/tokens) in GitHub
-- [Generate](https://github.com/settings/tokens/new) a classic GitHub token for your github account with repository privileges 
-- Select `public_repo` for scope
-- Copy the token after it is created - you won't be able to copy it once you navigate away from the create token screen.  You will use it when creating a .env file.
-- Add or update GITHUB_TOKEN  value in .env in root folder.  If it does not exist, copy .env.EXAMPLE to .env
+### Configure Source
 
 ### Google Account and Cloud Project Setup (one time)
 
-See [Create Google Cloud Project Credentials and Token With Script](https://docs.google.com/document/d/1G8wdmTtayEgsVu4F9KdqvGLq_F4Xxecs9dDv17IAER0/edit#heading=h.jg7pw39gg92s)
-
-- Identify Google Account to be used that has read privileges to the Guides google folder
-
-**Manual Process**
-- Create a Google Cloud project for that Google Account
-- Generate credentials for the project
-- Using the credentials, generate a token
-- Add or update .env in the root directory for credentials and token generated in previous section:
+- Log into Google with your account or create a Google account to use for development.
+- Create a Google Cloud project ??? details
+- Identify Google Drive directory that holds the contents of the markdown to be converted.  Copy files over if not already done.  Account used in previous step must be the same.
+- Create a token either manually or using a script.  If you use the script, it will prompt you to create or select a Google Cloud project and it will create the credentials (CLIENT_ID and CLIENT_SECRET).  
+   - Automated process: from bash, run `./generate-token.sh`
+   - Manual Process
+     - Create a Google Cloud project for that Google Account
+     - Generate credentials for the project
+     - Using the credentials, generate a token
+     - Add or update .env in the root directory for credentials and token generated in previous section:
 
 ```
 GOOGLE_OAUTH_CLIENT_ID
@@ -41,11 +27,23 @@ GOOGLE_OAUTH_CLIENT_SECRET
 GOOGLE_DOCS_TOKEN
 ```
 
-**Automated Process**
-Run ./generate-token.sh (if regenerating token, remove GOOGLE_DOCS_TOKEN variable and if desired, GOOGLE_OAUTH variables)
+### Configure Output
+
+#### Option 1 - Write Directly to Website Repo on GitHub
+
+- Fork Website repository
+- Generate a personal GitHub token
+- Log into GitHub
+- Click [here](https://github.com/settings/tokens/new) or manually:
+  - Under your profile icon or photo, open [Settings=>Developer Settings=>Personal Tokens=>Tokens Classic=>Generate new token=>Generate new token (classic))]
+- Enter Note for the token (e.g., Generate Markdown)
+- Select `public_repo` for scope
+- Click Generate token button
+- Copy the token after it is created - you won't be able to copy it once you navigate away from the create token screen.  You will use it when creating a .env file.
+- Add or update GITHUB_TOKEN  value in .env in root folder.  If it does not exist, copy .env.EXAMPLE to .env
 
 ## Web Hook
-A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.  This has not yet been implemented.
+This is TBD.  A webhook will be created in a designated Google Drive directory.  Any time a Google Document is created, updated, or deleted the webhook will generate a markdown and write that markdown to a designated Github location.  This has not yet been implemented.
 
 ### Install npm packages
 cd utils
