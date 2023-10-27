@@ -16,15 +16,15 @@
 - Create a token either manually or using a script.  If you use the script, it will prompt you to create or select a Google Cloud project and it will create the credentials (CLIENT_ID and CLIENT_SECRET).  
    - Automated process: from bash, run `./generate-token.sh`
    - Manual Process
-     - Create a Google Cloud project for that Google Account
+     - Create a Google Cloud project
      - Generate credentials for the project
      - Using the credentials, generate a token
      - Add or update .env in the root directory for credentials and token generated in previous section:
 
 ```
-GOOGLE_OAUTH_CLIENT_ID
-GOOGLE_OAUTH_CLIENT_SECRET
-GOOGLE_DOCS_TOKEN
+           GOOGLE_OAUTH_CLIENT_ID
+           GOOGLE_OAUTH_CLIENT_SECRET
+           GOOGLE_DOCS_TOKEN
 ```
 
 ### Configure Output
