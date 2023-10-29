@@ -63,6 +63,8 @@ source ./activate.sh
 
 ### Regenerating Migration Scripts
 
+This would only be done if the development team wants fewer migration scripts to make it easier to read.
+
 1. Kill server started with ./start-dev.sh
 1. From postgres using postgres db: `delete from django_migrations where app='django_kb_app'
 1. From postgres IDE: drop any tables that begin with postgres
