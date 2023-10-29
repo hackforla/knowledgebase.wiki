@@ -78,7 +78,7 @@ cd ..
 1. From terminal:
 
 ```
-cd DjangoApisPostgreSQL
+cd django_root
 python3 -m venv venv
 source ./activate.sh
 pip install -r requirements.txt
@@ -88,7 +88,7 @@ pip install -r requirements.txt
 
 From a second terminal:
 ```
-cd DjangoApisPostgreSQL
+cd django_root
 ./activate.sh
 ./populate-seedddata.sh
 ```
@@ -101,7 +101,7 @@ Since you started the server in the previous step, you can skip the next section
 1. From terminal:
 
 ```
-cd DjangoApisPostgreSQL
+cd django_root
 source ./start-dev.sh
 ```
 
@@ -128,9 +128,9 @@ source ./activate.sh
 ### Regenerating Migration Scripts
 
 1. Kill server started with ./start-dev.sh
-1. From postgres using postgres db: `delete from django_migrations where app='knowledgebase'
+1. From postgres using postgres db: `delete from django_migrations where app='django_kb_app'
 1. From postgres IDE: drop any tables that begin with postgres
-1. Remove knowledgebase/migrations directory using gui or with command `rm -rf knowledgebase/migrations`
+1. Remove knowledgebase/migrations directory using gui or with command `rm -rf django_kb_app/migrations`
 1. `./start-dev.sh` will automatically regenerate migrate scripts.
 1. localhost:8000/admin
 1. Log in with admin for username and password
