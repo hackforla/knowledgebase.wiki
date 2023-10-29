@@ -1,7 +1,7 @@
 ## Prerequisites
 - Installed Git, NodeJS, python, postgres, python IDE (pycharm or vscode recommended), postgres IDE (for example, DBVisualizer)
 - Knowledgebase cloned or forked
-
+=================================================================
 ## Knowledgebase / BOP Catalog Setup
 
 ### First Time Set up:
