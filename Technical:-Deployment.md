@@ -46,6 +46,7 @@ source ./start-dev.sh
 If you need to open the terminal for other reasons than running start-dev.sh, you can manually run:
 
 ```
+cd django_root
 source ./activate.sh
 ```
 
