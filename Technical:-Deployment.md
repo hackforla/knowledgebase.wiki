@@ -1,7 +1,9 @@
 ## Prerequisites
 - Installed Git, NodeJS, python, postgres, python IDE (pycharm or vscode recommended), postgres IDE (for example, DBVisualizer)
 - Knowledgebase cloned or forked
+
 =================================================================
+
 ## Knowledgebase / BOP Catalog Setup
 
 ### First Time Set up:
@@ -69,6 +71,9 @@ source ./activate.sh
 1. localhost:8000/admin
 1. Log in with admin for username and password
 1. Populate Gdoc table, set Google ID to `1rGLToDtbpnhKtkIcdcVQA3N3hWbyKFEs_BUmuD90VaE`
+
+=================================================================
+
 
 ## Setup for Google Doc to Markdown Conversion
 
