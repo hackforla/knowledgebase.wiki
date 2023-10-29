@@ -41,12 +41,6 @@ cd django_root
 source ./start-dev.sh
 ```
 
-or
-
-```
-./start-dev.sh
-```
-
 ### Activate Python when you open terminal
 
 If you need to open the terminal for other reasons than running start-dev.sh, you can manually run:
