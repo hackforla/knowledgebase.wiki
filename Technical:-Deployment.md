@@ -3,9 +3,9 @@
 - Installed Git, NodeJS, python, postgres, python IDE (pycharm or vscode recommended), postgres IDE (for example, DBVisualizer)
 
 ### Knowledge
-- Git
-- Python Click [here](https://python.swaroopch.com/) and read up to and including "Data Structures".  This will be enough to get you started, although the other sections are commended
-- Part 1 and Part 2 of ["Writing your first Django app"](https://docs.djangoproject.com/en/4.2/intro/tutorial01/)
+- **Git**
+- **Python** Click [here](https://python.swaroopch.com/) and read up to and including "Data Structures".  This will be enough to get you started, although the other sections are commended
+- **Django** Part 1 and Part 2 of ["Writing your first Django app"](https://docs.djangoproject.com/en/4.2/intro/tutorial01/)
 
 =================================================================
 
@@ -79,7 +79,7 @@ This would only be done if the development team wants fewer migration scripts to
 
 
 =================================================================
-STOP HERE IF NO WORKING ON MARKDOWN CONVERSION
+STOP HERE IF NOT WORKING ON MARKDOWN CONVERSION
 =================================================================
 
 
