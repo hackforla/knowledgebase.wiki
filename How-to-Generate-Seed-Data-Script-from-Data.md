@@ -2,7 +2,6 @@
 These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
 
 - Setup (activate) python env
-- Identify directory for saving JSON files.  If none created, use `core/initial_data` if you want to be consistent with people depot.
 - If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  It may already be incorporated into your scripts.  Here is an example of a script:
 ```
 #!/bin/bash
@@ -21,7 +20,7 @@ fi
 export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
 ```
 
-# Create JSON file with data
+# Create Scripts and JSON Files
 
 ## Autogenerate JSON
 After the data has been entered into the database, you can use any of these commands to autogenerate JSON:
