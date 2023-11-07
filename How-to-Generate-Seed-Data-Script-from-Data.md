@@ -24,7 +24,7 @@ export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
 # Create JSON file with data
 
 ## Autogenerate JSON
-You can use any of these commands to autogenerate JSON:
+After the data has been entered into the database, you can use any of these commands to autogenerate JSON:
 
 ```
 python3 manage.py dumpdata <app_name>.<model_name> > <filename>.json
@@ -38,7 +38,13 @@ python3 manage.py dumpdata knowledgebase.gdocs > fixtures/knowledgebase-gdocs.js
 python3 manage.py dumpdata auth > auth.json
 python3 manage.py dumpdata > alldata.json 
 ```
-Here's an example for what data for people model might look like in JSON:
+
+- Edit JSON file
+  - **Format document:** Use your editor's autoformat for better readability.
+  - **Remove extraneous non-json**: The JSON file may have output that is generated before the JSON data.
+  - **Remove unneeded data:** Remove data for models if you don't want the data to be included.
+
+Here's an example of dump of person data:
 
 ```
 [
@@ -61,13 +67,9 @@ Here's an example for what data for people model might look like in JSON:
 ]
 ```
 
+
 ## How To Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
 `python3 manage.py dumpdata auth > auth.json`
-
-## Edit JSON file
-- Format document**: Use your editor's autoformat for better readability.
-- Remove extraneous non-json**: The JSON file may have output that is generated before the JSON data.
-- Remove data for models if you don't want the data to be included.
 
 # Methods for Loading Data
 **Method 1:** Create a data directory and migration script.  
