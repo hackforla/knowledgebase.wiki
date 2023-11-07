@@ -2,7 +2,7 @@
 These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
 
 - Setup (activate) python env
-- If applicable, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE.  It may already be incorporated into your scripts.  Here is an example of a script:
+- If not already done, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE. You must source the script so that env variables are available to your session.  Here is an example of a script:
 ```
 #!/bin/bash
 (return 0 2>/dev/null) && sourced="true" || sourced="false"
