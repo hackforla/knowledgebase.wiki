@@ -61,10 +61,8 @@ Here's an example for what data for people model might look like in JSON:
 ]
 ```
 
-## Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
+## How To Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
 `python3 manage.py dumpdata auth > auth.json`
-
-Remove unneeded data.
 
 ## Edit JSON file
 - Format document**: Use your editor's autoformat for better readability.
@@ -72,56 +70,47 @@ Remove unneeded data.
 - Remove data for models if you don't want the data to be included.
 
 # Methods for Loading Data
-## Manually Loading Data
-- Run a script or run commands from terminal to load data.  This is the simplest of the three methods.
+**Method 1:** Create a data directory and migration script.  
+
+1. Create a data and data/migrations directory below the top level Django directory (where manage.py exists)
+2. Create empty __init__.py in data and data/migration directories
+3. Add json files to data directory
+4. Create your first script with a dependency on an existing migration script that creates a model.
+
+Example code if store is the name of the app:
+```
+Script name: 0001_author_data.py
+
+from django.db import migrations
+
+def loadJsonData(__app, __schema_editor):
+    print("Loading JSON data for books")
+    call_command('loaddata','../author_data.json')
+    
+class Migration(migrations.Migration):
+    dependencies = [("store", "0006_customer_data"),]
+    operations = [ migrations.RunPython(loadJsonData),]
+```
+5. For each subsequent script do the same as above, but change dependencies to be the previous data script.  For example:
+def loadJsonData(app, schema_editor):
+```
+...
+...
+class Migration(migrations.Migration):
+    dependencies = [("store", "0006_customer_data"),]
+    operations = [ migrations.RunPython(loadJsonData),]
+```
+
+## Method 2: Manually Loading Data
+- Run a script or run commands from terminal to load data.
 
 Example script:
 ```
 source scripts/set_dev.sh
 python3 manage.py loaddata <json data directory>/<filename>.json
 ```
-## Modify migration
-Method 1: Create a script migrate-and-seed.sh that calls both migrate and seeddata.  This script can only be executed once for a database.
-```
-scrips/dev-settings.sh
-python3 manage.py migrate
-python3 manage.py loaddata <json data directory>/<filename>.json
-```
-Method 2: Add migration to existing sequenced model script.  
-
-This can be useful if people are already using the application and are at different states of migration.  If you have not released and you want to delete and regenerate model scripts, the changes would get overridden.
-
-For instance, let's say you add a new model books and then run makemigrations.  You can modify 0006_books.py to populate books.  If you plan on regenerating scripts, the 0006_books.py may get deleted.
-
-```
-... (create book model)
-python3 manage.py loaddata <path to json data file>/book.json
-```
-
-Method 3: Create a new sequenced load script.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_people.py and you want a script to load books data, you could call the script 0008_load_books.py.
-
-Example code:
-```
-Script name: 0003_load_books.py
-
-from django.db import migrations
-
-def loadJsonData(app, schema_editor):
-    print("Loading JSON data for books")
-    python3 manage.py loaddata <path to json data file>/book.json
-
-    
-class Migration(migrations.Migration):
 
 
-    dependencies = [
-        ("knowledgebase", "0006_books"),
-    ]
-
-    operations = [
-        migrations.RunPython(loadJsonData),
-    ]
-```
 # Resources
 - [django 3.1 docs on initializing data](https://docs.djangoproject.com/en/3.1/howto/initial-data/)
 - [Automating Data Seed for Tests](https://rmdra08.medium.com/automate-data-seeding-in-tests-for-django-applications-67369373d6b9)
