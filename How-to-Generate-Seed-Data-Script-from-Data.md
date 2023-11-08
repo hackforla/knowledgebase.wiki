@@ -1,4 +1,4 @@
-This Google Docs [guide](https://docs.google.com/document/d/1qFxrSftoWjoCoM7fUwTaRWGG5lzURu6rg6RDn70iqz0/edit) has generic steps when creating a new project.  Below steps are specific to knowledgebase project.
+This Google Docs [guide](https://docs.google.com/document/d/1qFxrSftoWjoCoM7fUwTaRWGG5lzURu6rg6RDn70iqz0/edit) has generic steps when creating a new project.  Below steps are specific to knowledgebase project.  For People Depot or if the data is in a spreadsheet, look at instructions in HackForLA People Depot repo either in [main branch](https://github.com/hackforla/peopledepot/blob/main/docs/how-to/create-initial-data-migrations.md) or if not available look at https://github.com/ethanstrominger/peopledepot/blob/initial-data-migration-36/docs/how-to/create-initial-data-migrations.md.
 
 # Setup
 ```
