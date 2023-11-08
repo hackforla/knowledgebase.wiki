@@ -1,28 +1,14 @@
+This [guide](https://docs.google.com/document/d/1qFxrSftoWjoCoM7fUwTaRWGG5lzURu6rg6RDn70iqz0/edit) has generic steps when creating a new project
+
 # Setup
-These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
-
-- Setup (activate) python env
-- If not already done, run script from terminal to set up dev environment settings that at a minimum sets DJANGO_SETTINGS_MODULE. You must source the script so that env variables are available to your session.  Here is an example of a script:
 ```
-#!/bin/bash
-(return 0 2>/dev/null) && sourced="true" || sourced="false"
-if [ "$sourced" != "true" ]; then
-    echo "Error, script not sourced.  Please run 'source ./set-dev-settings.sh'"
-    exit 1
-fi
-export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
-#!/bin/bash
-(return 0 2>/dev/null) && sourced="true" || sourced="false"
-if [ "$sourced" != "true" ]; then
-    echo "Error, script not sourced.  Please run 'source ./set-dev-settings.sh'"
-    exit 1
-fi
-export DJANGO_SETTINGS_MODULE=DjangoRestApisPostgreSQL.dev_settings
+cd django-root
+source ./activate.sh
+source ./set-dev-settings.sh
 ```
 
-# Create Scripts and JSON Files
 
-## Autogenerate JSON
+# Autogenerating JSON
 After the data has been entered into the database, you can use any of these commands to autogenerate JSON:
 
 ```
@@ -67,11 +53,13 @@ Here's an example of dump of person data:
 ```
 
 
-## How To Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
-`python3 manage.py dumpdata auth > auth.json`
+# How To Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
+Follow instructions above.  When running command to dumpdata, use this:
+```
+python3 manage.py dumpdata auth > auth.json
+```
 
-# Methods for Loading Data
-**Method 1:** Create a data directory and migration script.  
+# Loading Data During Migration w/Data Directory 
 
 1. Create a data and data/migrations directory below the top level Django directory (where manage.py exists)
 2. Create empty __init__.py in data and data/migration directories
@@ -102,7 +90,7 @@ class Migration(migrations.Migration):
     operations = [ migrations.RunPython(loadJsonData),]
 ```
 
-## Method 2: Manually Loading Data
+## Manually Load Data
 - Run a script or run commands from terminal to load data.
 
 Example script:
