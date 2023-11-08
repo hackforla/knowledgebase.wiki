@@ -1,4 +1,4 @@
-This [guide](https://docs.google.com/document/d/1qFxrSftoWjoCoM7fUwTaRWGG5lzURu6rg6RDn70iqz0/edit) has generic steps when creating a new project
+This Google Docs [guide](https://docs.google.com/document/d/1qFxrSftoWjoCoM7fUwTaRWGG5lzURu6rg6RDn70iqz0/edit) has generic steps when creating a new project
 
 # Setup
 ```
