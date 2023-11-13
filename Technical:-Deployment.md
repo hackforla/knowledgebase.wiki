@@ -13,33 +13,34 @@
 
 ### First Time Set up:
 
-1. Start Postgres
 1. If using your account
    - Fork repository in github
    - Clone fork
 1. If you have maintain privileges for this repo, just clone this repo directly
 
-1. From terminal:
-
-```
-cd django_root
-python3 -m venv venv
-source ./activate.sh
-pip install -r requirements.txt
-# runs migration on database, creates admin user, and starts server
-./start-dev.sh
-```
-
-From a second terminal:
-```
-cd django_root
-./activate.sh
-./populate-seedddata.sh
-```
-
 Since you started the server in the previous step, you can skip the next section.
 
-### Start Server
+### Start Docker
+Type:
+```
+docker-compose up --build
+```
+
+
+### Manually Running Python or Django
+
+If you need to open the terminal to try some Django or Python commands:
+
+Open terminal in Docker for django-hfla-web
+Run
+
+```
+cd django_root
+source ./activate.sh
+```
+
+### Running Locally
+Docker is the preferred method for starting.  If Docker is not working or you have some other reason to run it locally:
 
 1. Start Postgres
 1. From terminal:
@@ -47,15 +48,6 @@ Since you started the server in the previous step, you can skip the next section
 ```
 cd django_root
 source ./start-dev.sh
-```
-
-### Activate Python when you open terminal
-
-If you need to open the terminal for other reasons than running start-dev.sh, you can manually run:
-
-```
-cd django_root
-source ./activate.sh
 ```
 
 ### Modifying Schema
