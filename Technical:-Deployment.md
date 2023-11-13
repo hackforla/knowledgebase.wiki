@@ -21,7 +21,7 @@
 Since you started the server in the previous step, you can skip the next section.
 
 ### Start Docker
-Type:
+From the terminal, type:
 ```
 docker-compose up --build
 ```
@@ -60,11 +60,9 @@ source ./start-dev.sh
 
 This would only be done if the development team wants fewer migration scripts to make it easier to read.
 
-1. Kill server started with ./start-dev.sh
-1. From postgres using postgres db: `delete from django_migrations where app='django_kb_app'
-1. From postgres IDE: drop any tables that begin with postgres
-1. Remove knowledgebase/migrations directory using gui or with command `rm -rf django_kb_app/migrations`
-1. `./start-dev.sh` will automatically regenerate migrate scripts.
+1. Drop all tables under public schema
+1. Remove django_kp_app/migrations directory using gui or with command `rm -rf django_kb_app/migrations`
+1. Starting Docker (or running ./start-dev.sh locally) will automatically regenerate migrate scripts.
 1. localhost:8000/admin
 1. Log in with admin for username and password
 1. Populate Gdoc table, set Google ID to `1rGLToDtbpnhKtkIcdcVQA3N3hWbyKFEs_BUmuD90VaE`
