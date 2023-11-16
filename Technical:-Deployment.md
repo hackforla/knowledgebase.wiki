@@ -20,7 +20,7 @@
 
 Since you started the server in the previous step, you can skip the next section.
 
-### Windows Users Only
+### Windows Users ( This only needs to be done once )
 To avoid potential issues with Git line endings, disable Git EOL conversion before running the Docker script.<br>
 From the bash terminal, type:
 ```
