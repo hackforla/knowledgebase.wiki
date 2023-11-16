@@ -20,13 +20,20 @@
 
 Since you started the server in the previous step, you can skip the next section.
 
+### Windows Users Only
+To avoid potential issues with Git line endings, disable Git EOL conversion before running the Docker script.<br>
+From the bash terminal, type:
+```
+git config --global core.autocrlf false
+git add --renormalize .
+```
+
 ### Start Docker
 From the terminal, type:
 ```
 docker build -t kb-web-image . # this only needs to be done once
 docker-compose up
 ```
-
 
 ### Manually Running Python or Django
 
