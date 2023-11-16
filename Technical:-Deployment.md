@@ -23,7 +23,7 @@ Since you started the server in the previous step, you can skip the next section
 ### Start Docker
 From the terminal, type:
 ```
-docker build -t kb-web-image Dockerfile # this only needs to be done once
+docker build -t kb-web-image . # this only needs to be done once
 docker-compose up
 ```
 
