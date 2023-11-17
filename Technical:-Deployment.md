@@ -20,19 +20,20 @@
 
 Since you started the server in the previous step, you can skip the next section.
 
-### Windows Users ( This only needs to be done once )
-To avoid potential issues with Git line endings, disable Git EOL conversion before running the Docker script.<br>
-From the bash terminal, type:
-```
-git config --global core.autocrlf false
-git add --renormalize .
-```
-
 ### Start Docker
 From the terminal, type:
 ```
 docker build -t kb-web-image . # this only needs to be done once
 docker-compose up
+```
+
+### Windows Users ( This only needs to be done once )
+After `docker-compose` up, you might get `./start-docker.sh: no such file or directory`.
+To avoid issues with Git line endings, disable Git EOL conversion before running the Docker script.<br>
+From the bash terminal, type:
+```
+git config --global core.autocrlf false
+git add --renormalize .
 ```
 
 ### Manually Running Python or Django
