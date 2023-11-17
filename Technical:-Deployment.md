@@ -28,7 +28,7 @@ docker-compose up
 ```
 
 ### Windows Users ( This only needs to be done once )
-After `docker-compose` up, you might get `./start-docker.sh: no such file or directory`.
+After `docker-compose up`, you might get `./start-docker.sh: no such file or directory`.
 To avoid issues with Git line endings, disable Git EOL conversion before running the Docker script.<br>
 From the bash terminal, type:
 ```
