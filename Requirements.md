@@ -16,4 +16,5 @@ As a... | I want to... | so that | Priority
 -- | -- | -- | --
 reader | see guides on the web | I can learn information useful for my role | 1
 reader | filter guides on the web by various criteria specified in the [query tables section of the data model](./Data-Model) | I can easily find information | 1
-admin | maintain meta data about assets 
+admin | maintain meta data about assets | so that readers can browse a list of assets | 1
+admin | maintain query criteria for those assets | so that readers can query by desired criteria | 1
