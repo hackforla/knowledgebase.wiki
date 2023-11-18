@@ -3,8 +3,8 @@ Note: Current model only has gdoc which is equivalent of assets.  Some columns i
 
 - Asset Group 
   - M-M Assets
-    - 1-M Actual content asset URL (google doc, PDF, etc).  URL must be unique across assets.  Not stored in a separate table.
-    - 1-M Google ID for documents to be generated on website.  URL can be derived from Google ID.
+    - 1-1 Actual content asset URL (google doc, PDF, etc).  URL must be unique across assets.  Not stored in a separate table.
+    - 1-1 Google ID for documents to be generated on website.  URL can be derived from Google ID.
   
 # Query Criteria Tables
 This is a list of all criteria that will be associated with an asset group so that you can query by the criteria.  
@@ -21,6 +21,6 @@ Terminology:
 | M-M | Program Area ||
 | M-M | Phase (Review Status?) ||
 | M-M | Programming Language | Not maintained in admin app.  Will be derived from Git |
-| M-M | Contributor | Currently called "Author" in admin app.  In addition to name, it will have many other details about the contributor |
+| M-M | Contributor | Currently called "Author" in admin app.  In addition to name, it will have many other details about the contributor.  A role needs to be specified for the contributor associated with the asset |
 | M-M | Tool ||
 | 1-M | Primary Tool ||
