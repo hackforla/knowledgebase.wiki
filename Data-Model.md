@@ -20,7 +20,7 @@ Terminology:
 | M-M | Practice Area ||
 | M-M | Program Area ||
 | M-M | Phase (Review Status?) ||
-| M-M | Programming Language | Not maintained in admin app.  Will be derived from Git |
+| M-M | Programming Language? | Not maintained in admin app.  Will be derived from Git? |
 | M-M | Contributor | Currently called "Author" in admin app.  In addition to name, it will have many other details about the contributor.  A role needs to be specified for the contributor associated with the asset |
 | M-M | Tool ||
 | 1-M | Primary Tool ||
