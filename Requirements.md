@@ -8,10 +8,12 @@ Reader Status: COMPLETED, IN PROGRESS, DEPRECATED
 
 Review Status: IN DEVELOPMENT, IN REVIEW, IN REVIEW FOR FORMATTING, COMPLETED, DEPRECATED
 
-Role:
+Terminology:
 - Reader - a developer, UI/UX, or product manager 
+- Asset - content available on the web about how to work effectively on a project team for creating web apps
 
 As a... | I want to... | so that | Priority
 -- | -- | -- | --
 reader | see guides on the web | I can learn information useful for my role | 1
-reader | filter guides on the web by various criteria specified in the [query tables section of](./Data-Model) | I can easily find information |
+reader | filter guides on the web by various criteria specified in the [query tables section of the data model](./Data-Model) | I can easily find information | 1
+admin | maintain meta data about assets 
