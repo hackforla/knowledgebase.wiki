@@ -14,4 +14,4 @@ Role:
 As a... | I want to... | so that | Priority
 -- | -- | -- | --
 reader | see guides on the web | I can learn information useful for my role | 1
-reader | filter guides on the web by various criteria (see [data model - references section (./DataModel) | I can easily find information |
+reader | filter guides on the web by various criteria (see [data model - references section](./DataModel) | I can easily find information |
