@@ -1,4 +1,5 @@
-Information on this project is organized as follows:
+Information n the wiki is organized as follows:
 
-* Prioritized [requirements Wiki](./Requirements)
+* Prioritized [requirements](./Requirements)
 * Code in [this repository](../) (same as Wiki)
+* 
