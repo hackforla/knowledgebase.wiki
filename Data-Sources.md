@@ -1,4 +1,3 @@
-## Pending
   * program area - people depot (currently website)
   * practice area - people depot (could not find)
     * see the https://www.hackforla.org/communities-of-practice for current 
