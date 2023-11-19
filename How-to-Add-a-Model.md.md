@@ -1,3 +1,0 @@
-- Copy files in topic_area to a new folder <model>
-- Rename files to replace topic_area with <model>
-- Modify scripts
