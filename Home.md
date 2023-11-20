@@ -5,4 +5,4 @@ Information n the wiki is organized as follows:
 * [Data Model](./Data-Model)
 * [Data Sources](./Data-Sources)
 * [Screen Shots](./Screen-Shots)
-* [How to Contribute]()
+* [How to Contribute](./How-to-Contribute)
