@@ -1,5 +1,7 @@
 Information n the wiki is organized as follows:
 
-* Prioritized [requirements](./Requirements)
-* Code in [this repository](../) (same as Wiki)
-* 
+* [Requirements](./Requirements)
+* [Code in this repository](../) (same as Wiki)
+* [Data Model](./Data-Model)
+* [Data Source](./Data-Source)
+* [Screen Shots)(./Screen Shots)
