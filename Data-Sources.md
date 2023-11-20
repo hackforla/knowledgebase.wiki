@@ -5,7 +5,8 @@
 - practice area - will come from people depot.  S
   - from [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861) and [Toolkit page](https://www.hackforla.org/toolkit) includes Development, Project Management, Design, Professional Development.
     - used on website on https://www.hackforla.org/communities-of-practice and [Toolkit](https://www.hackforla.org/toolkit)
-    - Community of Practice statements for each practice area listed below - (not sure where this list came from, somewhere on website)
+    - Community of Practice statements for each practice area listed below - ([Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) and from somewhere on website)
+      - [ ] ===> [Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) does not include some of the links below.  Okay to update?
       - [Data Science](https://github.com/hackforla/data-science/blob/master/README.md)
       - [Devops (Hosting, Infrastructure and Architecture)](https://github.com/hackforla/ops/blob/master/README.md)
       - [Marketing](https://github.com/hackforla/engineering/blob/main/README.md)
