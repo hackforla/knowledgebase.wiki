@@ -12,8 +12,7 @@
       * [User Research](https://github.com/hackforla/UI-UX/blob/main/README.md)
       * [UI/UX](https://github.com/hackforla/UI-UX/blob/main/README.md)
   * language - pulled from GitHub 
-  * Tools
-    We are currently putting together a list of the tools used across all projects, that data is stored in the project.md files but eventually will be available via people depot and via a drop down on https://www.hackforla.org/projects-check/ 
-  * Contributor - subset of people depot users
+  * Tools - We are currently putting together a list of the tools used across all projects, that data is stored in the project.md files but eventually will be available via people depot.  See https://www.hackforla.org/projects-check/ and https://www.hackforla.org/projects.   
+  * Contributor - Comes from people depot users
 
 
