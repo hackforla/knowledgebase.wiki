@@ -13,6 +13,6 @@ Non-wiki resources:
 - [1Pass for passwords and credentials](https://hackforla-team.1password.com/signin?landing-page=%2Fvaults%2Fz6l2zrbyy5pe3i2u37nh72jtbq%2Fallitems%2Feoa7uk7ysruei43aw2gt5frywm)
   - [Knowledgebase](https://hackforla-team.1password.com/vaults/ltytxwjridyyzm7oyspkyfimdi/allitems/jgelyfhjioeomb7wjtvcbfezs4)
   - [PeopleDepot](https://hackforla-team.1password.com/vaults/3mrkxnofqkkbrhtdonpqz64gk4/allitems/am6pd5tcj3atiit5ejqotqce6m)
-  - [BOP figma](https://www.figma.com/file/XEr9WwIWKCVLaUZh5VQhXw/BOP-Design?type=design&node-id=2511-50&mode=design) - not part of MVP for Knowledgebase
-  - [Topic Areas](https://docs.google.com/spreadsheets/d/1YEWPIjfEPLd6FrjRKKHcmLt_9Ukk-vmSVPzVLCW63zc/edit#gid=0) - parts are relevant to Knowledgebase, especially list of topic areas
+- [BOP figma](https://www.figma.com/file/XEr9WwIWKCVLaUZh5VQhXw/BOP-Design?type=design&node-id=2511-50&mode=design) - not part of MVP for Knowledgebase
+- [Topic Areas](https://docs.google.com/spreadsheets/d/1YEWPIjfEPLd6FrjRKKHcmLt_9Ukk-vmSVPzVLCW63zc/edit#gid=0) - parts are relevant to Knowledgebase, especially list of topic areas
 
