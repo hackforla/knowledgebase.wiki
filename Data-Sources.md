@@ -18,7 +18,7 @@
   * language - pulled from GitHub 
     - [ ] ===> Do we need language?  How would it be used?  Could pull language into Tools (or Technologies)
   * Tools - We are currently putting together a list of the tools used across all projects, that data is stored in the project.md files but eventually will be available via people depot.  See https://www.hackforla.org/projects-check/ and https://www.hackforla.org/projects.   
-  - [ ] ===> Categorize tool as development technology (React, Python, Django, JavaScript) vs documentation (Google Sheets, Google Docs, 1Pass, etc)?
+    - [ ] ===> Categorize tool as development technology (React, Python, Django, JavaScript) vs documentation (Google Sheets, Google Docs, 1Pass, etc)?
   * Technologies
     - [ ] ===> Can technologies be combined with tools?  Bonnie indicated everything would go into tools
     - [ ] ===> What is meant by Primary Technology?
