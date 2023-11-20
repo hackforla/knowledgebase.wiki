@@ -1,3 +1,5 @@
+- asset type - specific to kb.  
+  - [ ] What are the values?  google doc, google sheet, PDF, html, word doc, rtf, csv - any other?
 - program area - will come from people depot.  See
  [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=163993898) or website for [projects](https://www.hackforla.org/projects/)
 - practice area - will come from people depot.  S
@@ -18,8 +20,9 @@
   * Tools - We are currently putting together a list of the tools used across all projects, that data is stored in the project.md files but eventually will be available via people depot.  See https://www.hackforla.org/projects-check/ and https://www.hackforla.org/projects.   
   - [ ] ===> Field for technology/programming language vs documentation (Google Sheets, Google Docs, 1Pass, etcetc)?
   * Technologies
-    - ===> [ ] Can technologies be combined with tools?  Bonnie indicated everything would go into tools
-    - ===> [ ] What is meant by Primary Technology?
-  * Contributor - Comes from people depot/knowledgebase users, no predetermined values
-
-
+    - [ ] ===> Can technologies be combined with tools?  Bonnie indicated everything would go into tools
+    - [ ] ===> What is meant by Primary Technology?
+  * Contributor - Two sources:
+    - knowledgebase users when associating a user as a contributor for an asset group or asset (API not required)
+    - knowledgebase
+    - [ ] ===> should contributor be per asset group or per asset?
