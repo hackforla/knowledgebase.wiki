@@ -1,6 +1,8 @@
   * program area - will come from people depot 
  Specified on [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=163993898).  Used on website for [projects](https://www.hackforla.org/projects/)
-  * practice area - will come from people depot.  Specified on [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861)
+  * practice area - will come from people depot.  S
+    * From [spreadsheet]
+(https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861) and [Toolkit page](https://www.hackforla.org/toolkit) includes Development, Project Management, Design, Professional Development.
     * used on website on https://www.hackforla.org/communities-of-practice and [Toolkit](https://www.hackforla.org/toolkit)
     * Community of Practice statements for each practice area listed below
       * [Data Science](https://github.com/hackforla/data-science/blob/master/README.md)
