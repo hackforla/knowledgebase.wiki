@@ -2,7 +2,7 @@
   - Specific to knowledgebase  
   - [ ] What are the values?  1Pass?, figma, google doc, google sheet, PDF, html, word doc, rtf, csv - any other?
   - [ ] should there be document type and tool? i.e.: 
-     - Google Doc/doc
+     - Google Doc/doca]
      - html/doc
      - rtf/doc
      - Microsoft Word/doc
@@ -18,12 +18,13 @@
 - sourced from people depot.  
 - See
  [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=163993898) or website for [projects](https://www.hackforla.org/projects/)
+   - used on website on https://www.hackforla.org/communities-of-practice and [Toolkit](https://www.hackforla.org/toolki
+- Values:
   - Development
   - Project Management
   - Design
   - Professional Development
 # Additional Practice Areas
-   - used on website on https://www.hackforla.org/communities-of-practice and [Toolkit](https://www.hackforla.org/toolki
     - Community of Practice statements for each practice area listed below - ([Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) and from somewhere on website)
       - [ ] ===> [Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) does not include some of the links below.  Okay to update?
       - [Data Science](https://github.com/hackforla/data-science/blob/master/README.md)
