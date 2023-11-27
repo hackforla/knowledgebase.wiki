@@ -15,3 +15,4 @@ Data from knowledgebase will eventually be used by the toolkit.  Asset Type need
 - Questions
   - - [ ] Should there be a toggle to show assets vs asset groups
   - - [ ] Phase or status?
+  - - [ ] Option for list?  (Ethan's pet peeve, prefer list :-) )
