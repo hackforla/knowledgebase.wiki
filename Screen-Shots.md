@@ -4,6 +4,7 @@
 ## Asset (Gdoc) Screen
 <img width="701" alt="image" src="https://github.com/hackforla/knowledgebase/assets/32078396/712a7ab6-9f15-40a2-b854-df62b8bef7d9">
 
-
+# Query Criteria Data (Asset Type, Practice Area, Program Area, Phase, Tools, Technologies, Contributor)
+See [Query Criteria Data page](../Query-Criteria-Data)
 
 # Toolkit Website
