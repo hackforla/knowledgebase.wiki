@@ -27,8 +27,8 @@
 # Additional Practice Areas
 - Community of Practice statements for each practice area listed below - ([Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) and from somewhere on website)
 - Questions
-  - - [ ] ===> Should Practice Areas include Devops, Marketing, Product Management, Revenue?
-  - - [ ] ===> [Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) does not include some of the links below.  Okay to update?
+  - - [ ] Should Practice Areas include Devops, Marketing, Product Management, Revenue?
+  - - [ ] [Practice Guide Project Board](https://github.com/hackforla/guides/wiki/Community-of-Practice-Guide-Project-Boards) does not include some of the links below.  Okay to update?
       - [Data Science](https://github.com/hackforla/data-science/blob/master/README.md)
       - [Devops (Hosting, Infrastructure and Architecture)](https://github.com/hackforla/ops/blob/master/README.md)
       - [Marketing](https://github.com/hackforla/engineering/blob/main/README.md)
@@ -55,7 +55,7 @@
 # Language 
 - pulled from GitHub 
 - Question(s)
-  - - [ ] ===> Do we need language?  How would it be used?  Could pull language into Tools (or Technologies)
+  - - [ ] Do we need language?  How would it be used?  Could pull language into Tools (or Technologies)
 # Tools 
 - Bonnie: "We are currently putting together a list of the tools used across all projects, that data is stored in the project.md files but eventually will be available via people depot."
 - See https://www.hackforla.org/projects-check/ and https://www.hackforla.org/projects.
