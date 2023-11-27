@@ -2,8 +2,9 @@ Information in the wiki is organized as follows:
 
 - [Requirements](./Requirements)
 - [Data Model](./Data-Model)
-- [Data Sources](./Data-Sources)
-- [Screen Shots](./Screen-Shots)
+- [Screen Shots]
+  - [Main screens](./Screen-Shots)
+  - [Query Criteria Data](./Query-Criteria-Data)
 - [How to Contribute](./How-to-Contribute)
 
 Non-wiki resources:
