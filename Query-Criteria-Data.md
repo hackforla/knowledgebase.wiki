@@ -1,5 +1,6 @@
 # Asset Type
 - Specific to knowledgebase  
+- Not currently part of knowledgebase database
 - Questions:
   - [ ] What are the values?  1Pass?, figma, google doc, google sheet, PDF, html, word doc, rtf, csv - any other?
   - [ ] should there be document type and tool? i.e.: 
