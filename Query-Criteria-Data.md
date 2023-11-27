@@ -2,7 +2,7 @@
 - Specific to knowledgebase  
 - Not currently part of knowledgebase database
 - Questions:
-  - [ ] What are the values?  1Pass?, figma, google doc, google sheet, PDF, html, word doc, rtf, csv - any other?
+  - [ ] What are the values?  
   - [ ] should there be document type and tool? i.e.: 
      - Google Doc/doca]
      - html/doc
