@@ -15,5 +15,7 @@ Non-wiki resources:
   - [Knowledgebase](https://hackforla-team.1password.com/vaults/ltytxwjridyyzm7oyspkyfimdi/allitems/jgelyfhjioeomb7wjtvcbfezs4)
   - [PeopleDepot](https://hackforla-team.1password.com/vaults/3mrkxnofqkkbrhtdonpqz64gk4/allitems/am6pd5tcj3atiit5ejqotqce6m)
 - [BOP figma](https://www.figma.com/file/XEr9WwIWKCVLaUZh5VQhXw/BOP-Design?type=design&node-id=2511-50&mode=design) - not part of MVP for Knowledgebase
-- [Topic Areas](https://docs.google.com/spreadsheets/d/1YEWPIjfEPLd6FrjRKKHcmLt_9Ukk-vmSVPzVLCW63zc/edit#gid=0) - parts are relevant to Knowledgebase, especially list of topic areas
+- [Topic Areas](https://docs.google.com/spreadsheets/d/1YEWPIjfEPLd6FrjRKKHcmLt_9Ukk-vmSVPzVLCW63zc/edit#gid=0)
+  - not all data is relevant to the toolkit
+- [List of asset info collected](https://docs.google.com/spreadsheets/d/1YEWPIjfEPLd6FrjRKKHcmLt_9Ukk-vmSVPzVLCW63zc/edit#gid=1734562905)
 
