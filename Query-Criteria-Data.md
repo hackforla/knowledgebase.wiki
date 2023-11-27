@@ -61,6 +61,11 @@
 - See https://www.hackforla.org/projects-check/ and https://www.hackforla.org/projects.
 - Question(s):   
   - - [ ] Categorize tool as development technology (React, Python, Django, JavaScript) vs documentation (Google Sheets, Google Docs, 1Pass, etc)?
+# Phase / Status
+- Example values: DRAFT,IN REVIEW,COMPLETED
+- Question(s): 
+  - - [ ] What are the values?
+  - - [ ] Phase or Status?
 # Technologies
 - Either sourced from knowledgebase or combined with tools
 - Questions
