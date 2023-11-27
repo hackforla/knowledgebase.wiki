@@ -17,6 +17,7 @@
 
 # Practice Area
 - sourced from people depot.  
+- See [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861) and [Toolkit page](https://www.hackforla.org/toolkit) includes Development, Project Management, Design, Professional Development.
 - Values:
   - Development
   - Project Management
@@ -38,7 +39,6 @@
 
 # Program Area
 - Sourced from people depot.  
-- See [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861) and [Toolkit page](https://www.hackforla.org/toolkit) includes Development, Project Management, Design, Professional Development.
 - See Program Area
  [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=163993898) or website for [projects](https://www.hackforla.org/projects/)
    - used on website on https://www.hackforla.org/communities-of-practice and [Toolkit](https://www.hackforla.org/toolki
