@@ -1,6 +1,9 @@
 # Current Admin App
 ## Home Screen
-Note: Asset Type is missing.  Asset Groups and Asset will replace Gdoc
+Note: 
+- Asset Type is missing.  
+- Organization or Brigade is missing
+- Asset Groups and Asset will replace Gdoc
 <img width="545" alt="image" src="https://github.com/hackforla/knowledgebase/assets/32078396/913fa3a8-2bc2-4ce0-9794-819c63e2e8de">
 ## Asset Group / Asset (Gdoc) Screen
 Note: This will be broken into two screens, asset groups and assets.  Asset groups will retain all the fields and associations of asset, except URL and Contributor.  Asset will have URL, asset type, and Contributors.  Asset Type is missing below.
