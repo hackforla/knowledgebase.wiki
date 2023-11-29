@@ -7,9 +7,13 @@ Information in the wiki is organized as follows:
   - [Query Criteria Data](./Query-Criteria-Data)
 - [How to Contribute](./How-to-Contribute)
 
+GitHub resources
+- [Code](../)
+- [Project](../projects/1) - note this uses Classic Project.  GitHub added some features to non-classic but also dropped some critical workflow functionality.
+
+
 Non-wiki resources:
 - [People Depot Table and Field Explanations](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=990760269)(Google Sheet) - includes tables used by KnowledgeBase.   Data values for tables specified.
-- [Code](../)
 - [BOP team roster](https://docs.google.com/spreadsheets/d/1-0SQyyvZGACrXdh6LKRk1EN2rD2qaHU21eGZ7-O0vwE/edit#gid=1806338047)
 - [1Pass for passwords and credentials](https://hackforla-team.1password.com/signin?landing-page=%2Fvaults%2Fz6l2zrbyy5pe3i2u37nh72jtbq%2Fallitems%2Feoa7uk7ysruei43aw2gt5frywm)
   - [Knowledgebase](https://hackforla-team.1password.com/vaults/ltytxwjridyyzm7oyspkyfimdi/allitems/jgelyfhjioeomb7wjtvcbfezs4)
