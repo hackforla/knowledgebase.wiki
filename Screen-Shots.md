@@ -23,7 +23,8 @@ Note:
 - Data from knowledgebase will eventually be used by the toolkit.  
 - Asset Type needs to be added.  
 - Phase and Status are the same - we need to decide on terminology
-<img width="691" alt="image" src="https://github.com/hackforla/knowledgebase/assets/32078396/31451f80-d061-4630-8a4b-2ecb4d1e23dc">
+<img width="691" alt="image" src="https://github.com/hackforla/knowledgebase/assets/32078396/31451f80-d061-4630-8a4b-2ecb4d1e23dc"/>
+
 - Questions
   - - [ ] Should there be a toggle to show assets vs asset groups
   - - [ ] Phase or status?
