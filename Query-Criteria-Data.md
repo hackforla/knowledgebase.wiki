@@ -14,7 +14,7 @@
      - Numbers/spreadsheet
      - Google Sheet/spreadsheet
      - Diagram/figma
-     - App/1Pass
+     - Diagram/Miro
 
 # Practice Area
 - sourced from people depot.  
