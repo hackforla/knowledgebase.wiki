@@ -15,6 +15,6 @@ Terminology:
 | M-M | Practice Area ||
 | M-M | Topic Area ||
 | M-M | Phase ||
-| M-M | User / Contributor | Currently called "Author" in admin app.  In addition to name, it will have many other details about the contributor.  A role needs to be specified for the contributor associated with the asset |
+| M-M | User / Contributor ||
 | M-M | Tool ||
 | 1-M | Primary Tool  ||
