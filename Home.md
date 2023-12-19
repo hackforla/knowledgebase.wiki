@@ -7,7 +7,7 @@ Information in the wiki is organized as follows:
   - [Query Criteria Data](./Query-Criteria-Data)
 - [How to Contribute](./How-to-Contribute)
 
-
+- [Questions from Developers](https://github.com/hackforla/BOP/issues/266)
 
 GitHub resources
 - [Code](../)
