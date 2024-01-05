@@ -6,22 +6,26 @@ Once you have the model name and the field, follow the instructions below.
  python manage.py makemigrations
  python manage.py migration
 ```
+
 2. Add code for displaying on screen.  You can manually edit **kb/api/admin.py** using TopicArea as an example or run
 ```
 python manage.py autogenerate_admin <ModelName>
 ```
- - Verify you can add and list asset types from admin screen
 
-3. Add serializer to specify which fields are returned by the serializer.  Standard kb apisreturn all fields except created_date and updated_date.  You can manually edit **kb/api/serializers.py** using TopicArea as an example or run 
+3. Verify you can add and list asset types from admin screen (http://
+
+4. Add serializer to specify which fields are returned by the serializer.  Standard kb apisreturn all fields except created_date and updated_date.  You can manually edit **kb/api/serializers.py** using TopicArea as an example or run 
 ```
 python manage.py autogenerate_serializers <ModelName>
 ```
 
-4. Add views and decorate with @extended_schema.  You can manually edit **kb/api/views.py** using TopicArea as an example or run
+4. Add views, decorate with @extended_schema, and specify serializer from previous step.  You can manually edit **kb/api/views.py** using TopicArea as an example or run
 ```
 python manage.py autogenerate_views <ModelName>
 ```
+
 5. Add tests.  You can manually edit the files specified below using TopicArea as an example or run
 ```
 python manage.py autogenerate_tests <ModelName>
 ```
+
