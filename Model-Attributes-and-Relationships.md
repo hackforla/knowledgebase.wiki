@@ -1,3 +1,5 @@
+>--< Many to Many
+>--- Many to One
 
 # Asset, Asset Groups, Categories, Type Relationships
 - Asset Groups (Name, Description) --< Assets
@@ -12,9 +14,9 @@ Asset Groups have the following fields in addition to the M-M data
 - Description - Display
 - Internal Source - Display if value provided
 - External Source - Display if value provided
-- Asset Group >--< Practice Area (Name)
-- Asset Group >--< Topic Area (Name)
-- Asset Group >--< Tool (Name)
+- Asset Group >--< Practice Areas (Name)
+- Asset Group >--< Topic Areas (Name)
+- Asset Group >--< Tools (Name)
 
 
 # Assets and Related Tables
@@ -29,5 +31,4 @@ Asset Groups have the following fields in addition to the M-M data
 - Slug - Internal
 - Published (T/F)? - Internal
 - Contributor(s) - Display
-- Asset >--< User /Contributor
-- Asset >--< Phase (Name)
+- Asset >-- Phase (Name)
