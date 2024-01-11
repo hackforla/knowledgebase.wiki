@@ -15,9 +15,8 @@ Asset Groups have the following fields in addition to the M-M data
 The following fields are M-M
 - >--< Practice Area (Name)
 - >--< Topic Area (Name)
-- >--< Phase (Name)
->--< User/Contributor
->--< Tool (Name)
+- >--< User/Contributor
+- >--< Tool (Name)
 
 # Assets and Related Query Criteria
 Asset >-- Asset Group
