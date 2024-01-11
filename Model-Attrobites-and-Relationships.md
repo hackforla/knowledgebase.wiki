@@ -11,12 +11,10 @@ Asset Groups have the following fields in addition to the M-M data
 - Description - Display
 - Internal Source - Display if value provided
 - External Source - Display if value provided
+- Asset Group >--< Practice Area (Name)
+- Asset Group >--< Topic Area (Name)
+- Asset Group >--< Tool (Name)
 
-The following fields are M-M
-- >--< Practice Area (Name)
-- >--< Topic Area (Name)
-- >--< User/Contributor
-- >--< Tool (Name)
 
 # Assets and Related Query Criteria
 Asset >-- Asset Group
@@ -29,5 +27,5 @@ Asset >-- Usability
 - Slug - Internal
 - Published (T/F)? - Internal
 - Contributor(s) - Display
-- >--< User /Contributor
-- >--< Phase (Name)
+- Asset >--< User /Contributor
+- Asset >--< Phase (Name)
