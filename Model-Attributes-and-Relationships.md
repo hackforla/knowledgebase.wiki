@@ -16,12 +16,11 @@ Asset Groups have the following fields in addition to the M-M data
 - External Source - Display if value provided
 - Asset Group >--< Practice Areas (Name)
 - Asset Group >--< Topic Areas (Name)
-- Asset Group >--< Tools (Name)
+- Asset Group >--< Tools (Primary (T/F), Name)
 
 
 # Assets and Related Tables
 - Asset >-- Asset Group
-- Asset >-- Tool (Primary Tool)
 - Asset >-- Usability
 - Active (T/F) - Internal
 - Published (T/F) - InternalThe following tabes have an M-M relationship with assets:
@@ -30,5 +29,5 @@ Asset Groups have the following fields in addition to the M-M data
 - Description - Display
 - Slug - Internal
 - Published (T/F)? - Internal
-- Contributor(s) - Display
+- Asset >--< Contributor(s)
 - Asset >-- Phase (Name)
