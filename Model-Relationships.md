@@ -1,20 +1,18 @@
 # Asset, Asset Groups, Categories, Types
-- Asset Groups 1-M => Assets
-- Asset Category 1-M => Asset Type 1-M => Assets
+- Asset Groups (Name) --< Assets
+- Asset Category (Name) --< Asset Type 1-M => Assets
 
 # User / Contributor and Organization
-- User M-M => Org
+- User >--< Org (Name)
 
-# Query Criteria
-Terminology:
-- 1-M means that an asset group can have only one value for that criteria (for example, there can only be one review status of an asset group).
-- M-M means that an asset group can have multiple values for that criteria (for example, an asset group can be relevant to multiple practice areas)
+# Asset Groups related query criteria
+The following tables have an M-M relationship with Asset Groups
+- Practice Area (Name)
+- Topic Area (Name)
+- Phase (Name)
+- User/Contributor
+- Tool (Name)
 
-| 1-M or M-M | Query Criteria | Notes |
-|------------|----------------|-------|
-| M-M | Practice Area ||
-| M-M | Topic Area ||
-| M-M | Phase ||
-| M-M | User / Contributor ||
-| M-M | Tool ||
-| 1-M | Primary Tool  ||
+The following tabes have an M-M relationship with assets:
+- Phase (Name)
+- Skill (rating, description)
