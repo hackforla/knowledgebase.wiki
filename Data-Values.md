@@ -25,7 +25,7 @@
 ### Organization
 - Created as needed
 
-# Phase
+### Phase
 - Values: DRAFT,IN REVIEW,COMPLETED
 
 ### Practice Area
@@ -51,4 +51,3 @@
 
 ### User / Contributor
 - Created as needed
-
