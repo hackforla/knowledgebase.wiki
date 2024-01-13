@@ -1,8 +1,12 @@
 ## Knowledgebase  Specific
+### Asset
+- Created as needed
+
 ### Asset Category
 - Values: document, presentation, spreadsheet, diagram, website
+
 ### Asset Type
-- Values:
+- Example values:
      - Google Doc/doc
      - html/doc
      - rtf/doc
@@ -12,28 +16,17 @@
      - excel/spreadsheet
      - Numbers/spreadsheet
      - Google Sheet/spreadsheet
-     - Diagram/figma
-     - Diagram/Miro
+     - figma/diagram
+     - Miro/diagram
 
 ### Asset Group
 - Created as needed
 
-### Asset
+### Organization
 - Created as needed
-
-
-### Usability
-- 1 - Not at all documented
-- 2 - Skeleton outline
-- 3 - Could be used by another brigade with someone to walk them through the process
-- 4 - Could be used by another brigade with a short summary of the process
-- 5 - Could be used by another brigade without extra consultation or context
 
 # Phase
 - Values: DRAFT,IN REVIEW,COMPLETED
-
-### Organization
-- Created as needed
 
 ### Practice Area
 - sourced from people depot.  
@@ -43,6 +36,13 @@
   - Project Management
   - Design
   - Professional Development
+
+### Usability
+- 1 - Not at all documented
+- 2 - Skeleton outline
+- 3 - Could be used by another brigade with someone to walk them through the process
+- 4 - Could be used by another brigade with a short summary of the process
+- 5 - Could be used by another brigade without extra consultation or context
 
 ## Values Maintained in People Depot
 ### Tools 
