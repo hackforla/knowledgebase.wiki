@@ -1,10 +1,8 @@
-# Asset Category
-- Name
-- Values: doc, spreadsheet, diagram
-# Asset Type
-- Foreign key to Asset Category
-- Name
-Values:
+## Knowledgebase  Specific
+### Asset Category
+- Values: document, presentation, spreadsheet, diagram, website
+### Asset Type
+- Values:
      - Google Doc/doc
      - html/doc
      - rtf/doc
@@ -17,41 +15,40 @@ Values:
      - Diagram/figma
      - Diagram/Miro
 
-# Asset Group
-- Name
-- Description
-??
-# Asset
-- Foreign key to asset group
-- Name
+### Asset Group
+- Created as needed
 
-# Practice Area
-- Name
+### Asset
+- Created as needed
+
+
+### Usability
+- 1 - Not at all documented
+- 2 - Skeleton outline
+- 3 - Could be used by another brigade with someone to walk them through the process
+- 4 - Could be used by another brigade with a short summary of the process
+- 5 - Could be used by another brigade without extra consultation or context
+
+# Phase
+- Values: DRAFT,IN REVIEW,COMPLETED
+
+### Organization
+- Created as needed
+
+### Practice Area
 - sourced from people depot.  
-- See [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861) and [Toolkit page](https://www.hackforla.org/toolkit) includes Development, Project Management, Design, Professional Development.
+- See [spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=815241861) and [Toolkit page](https://www.hackforla.org/toolkit) 
 - Values:
   - Development
   - Project Management
   - Design
   - Professional Development
 
-# Tool Category
-- Name
-- Values: Language, Framework/Library, Documentation, Other
+## Values Maintained in People Depot
+### Tools 
+- Example values: Google Sheets, Python, Flask, React, Microsoft Powerpoint
+- Will be entered by user either while or before adding a new Asset Group.
 
-# Tools 
-- Foreign key to tool category
-- Name
-
-# Phase
-- Name
-- Values: DRAFT,IN REVIEW,COMPLETED
-
-# Organization
-
-# User / Contributor
-- Keep name as user
-- Same fields as people depot
-- Two ways of determining the list:
-  - for list of contributors when associating a user as a contributor for an asset group or asset (API not required), this should include all users
+### User / Contributor
+- Created as needed
 
