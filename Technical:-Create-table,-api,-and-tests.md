@@ -24,7 +24,12 @@ python manage.py autogenerate_serializers <ModelName>
 python manage.py autogenerate_views <ModelName>
 ```
 
-5. Add tests.  You can manually edit the files specified below using TopicArea as an example or run
+5. Add url to urls.py, decorate with @extended_schema, and specify serializer from previous step.  You can manually edit **kb/api/views.py** using TopicArea as an example or run
+```
+python manage.py autogenerate_urls <ModelName>
+```
+
+6. Add tests.  You can manually edit the files specified below using TopicArea as an example or run
 ```
 python manage.py autogenerate_tests <ModelName>
 ```
