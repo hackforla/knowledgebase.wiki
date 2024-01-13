@@ -29,8 +29,18 @@ python manage.py autogenerate_views <ModelName>
 python manage.py autogenerate_urls <ModelName>
 ```
 
-6. Add tests.  You can manually edit the files specified below using TopicArea as an example or run
+6. Manually verify the API is working using Swagger documentation by navigating to http://localhost:8001/api/schema/swagger-ui/ and selecting the API from the list of APIs.
+
+7. Manually verify the schema using http://localhost:8001/api/schema/swagger-ui/ and navigating to the schema section.
+8. Verify URL http://localhost:8001/api/schema/ downloads or displays a schema and that the schema includes the API.
+
+9. Add tests.  You can manually edit the files specified below using TopicArea as an example or run
 ```
 python manage.py autogenerate_tests <ModelName>
+```
+
+10. To run tests, from terminal type:
+```
+pytest
 ```
 
