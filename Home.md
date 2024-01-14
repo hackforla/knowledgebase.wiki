@@ -2,9 +2,8 @@ Information in the wiki is organized as follows:
 
 - [Requirements](./Requirements)
 - [Data Model](./Model-Attributes-and-Relationships)
-- Screen Shots and Data
-  - [Main screens](./Screen-Shots)
-  - [Query Criteria Data](./Query-Criteria-Data)
+- Screen Shots (./Screen-Shots)
+- [Data Values](./Data-Values)
 - [How to Contribute](./How-to-Contribute)
 
 - [Questions from Developers](https://github.com/hackforla/BOP/issues/266)
