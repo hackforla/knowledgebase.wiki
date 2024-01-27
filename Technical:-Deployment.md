@@ -16,9 +16,8 @@
 1. If using your account
    - Fork repository in github
    - Clone fork
+   - Create a branch
 1. If you have maintain privileges for this repo, just clone this repo directly
-
-Since you started the server in the previous step, you can skip the next section.
 
 ### Start Docker
 From the terminal, type:
