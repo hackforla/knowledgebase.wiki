@@ -4,6 +4,7 @@
 # Asset, Asset Groups, Categories, Type Relationships
 - Asset Groups (Name, Description) --< Assets
 - Asset Category (Name) --< Asset Type (Name) ---< Assets
+- 
 
 # User / Contributor and Organization
 User attributes are be the same as People Depot.  Organization will use the same attributes as People Depot, once those are defined.  
@@ -21,7 +22,7 @@ Asset Groups have the following fields in addition to the M-M data
 
 # Assets and Related Tables
 - Asset >-- Asset Group
-- Asset >-- Usability
+- Asset >--< Usability
 - Active (T/F) - Internal
 - Published (T/F) - InternalThe following tabes have an M-M relationship with assets:
 - Google ID - Internal
@@ -29,5 +30,11 @@ Asset Groups have the following fields in addition to the M-M data
 - Description - Display
 - Slug - Internal
 - Published (T/F)? - Internal
-- Asset >--< Contributor(s)
+- Asset >--< Contributor(s)/User(s)
 - Asset >-- Phase (Name)
+
+People Depot tables
+Users
+Tools
+Practice Areas
+
