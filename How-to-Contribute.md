@@ -2,10 +2,10 @@ Contact Ethan Strominger (GitHub: @ethanstrominger, email: ethanstrominger2@gmai
 
 ### Development
 See 
-* [BOP-and-Knowledgebase-Overview,-Knowledgebase-MVP]
-* [Model-Attributes-and-Relationships]
-* [Technical:-Create-table,-api,-and-tests]
-* [Deployment Wiki](./Technical:-Deployment)
+* [Overview](BOP-and-Knowledgebase-Overview,-Knowledgebase-MVP)
+* [Movdels](Model-Attributes-and-Relationships)
+* [Create tab;es.A{Os.amdtests)(Technical:-Create-table,-api,-and-tests)
+* (Deployment Wiki](./Technical:-Deployment)
 
 Tools used: Python, Django, Docker
 
