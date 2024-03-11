@@ -28,7 +28,7 @@ git add --renormalize .
 ```
 If you don't do this, after `docker-compose up`, you might get `./start-docker.sh: no such file or directory`.  Even if running locally, there may be issues if you don't do the above.
 
-### Install Python Packages Locally (for both running application in Docker or locally)
+### Install Python Packages Locally (even if using Docker)
 
 If running Docker, it is still recommended to install Python packages locally.  This will improve Intellisense and compile errors in IDE such as VSCode. 
 
@@ -51,7 +51,6 @@ pip install -r requirements.txt
 ```
 
 #### Start App Locally
-Docker is the preferred method for starting.  If Docker is not working or you have some other reason to run it locally:
 From terminal:
 
 ```
