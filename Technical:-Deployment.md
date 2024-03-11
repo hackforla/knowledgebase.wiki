@@ -1,3 +1,7 @@
+## Future Edits
+
+Coming Soon - adjust headers, mysql. .env-docker-example
+
 ## Prerequisites
 - The following tools need to be installed
   - Git
