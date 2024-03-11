@@ -48,13 +48,13 @@ You can either run locally or run using docker.  If you want to run locally see 
 
 ### Running Locally
 #### Install Python Packages Locally
-- Install Python locally
-- From django_root directory:
+
 ```
+cd django_root
 pip install -r requirements.txt
 ```
 
-#### Start App Locally
+### Starting App Locally
 From terminal:
 
 ```
@@ -62,7 +62,7 @@ cd django_root
 cp .env.local-example .env.local # only needs to be done once
 source ./start-dev.sh
 ```
-#### Run Scripts Locally
+### Running Scripts Locally
 - Open terminal
 - From a terminal, run
 
