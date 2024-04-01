@@ -16,8 +16,12 @@ Asset Groups have the following fields in addition to the M-M data
 - Description - Display
 - Internal Source - Display if value provided
 - External Source - Display if value provided
+- Asset Group -< Assets
 - Asset Group >--< Topic Areas (Name)
-- Asset Group >--< Tools (Primary (T/F), Name)
+- Asset Group >--< Tools (Name)
+- Asset Group >- (Primary) Tool
+- Asset Group >- (Primary) Asset
+
 
 
 # Assets and Related Tables
