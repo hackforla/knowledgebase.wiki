@@ -1,10 +1,11 @@
 >--< Many to Many
 >--- Many to One
 
-# Asset, Asset Groups, Categories, Type Relationships
+# Asset and Relationships
 - Asset Groups (Name, Description) --< Assets
 - Asset Category (Name) --< Asset Type (Name) ---< Assets
-- 
+- Asset >--< Practice Areas (Name)
+
 
 # User / Contributor and Organization
 User attributes are be the same as People Depot.  Organization will use the same attributes as People Depot, once those are defined.  
@@ -15,7 +16,6 @@ Asset Groups have the following fields in addition to the M-M data
 - Description - Display
 - Internal Source - Display if value provided
 - External Source - Display if value provided
-- Asset Group >--< Practice Areas (Name)
 - Asset Group >--< Topic Areas (Name)
 - Asset Group >--< Tools (Primary (T/F), Name)
 
