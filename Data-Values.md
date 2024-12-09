@@ -6,7 +6,7 @@
 - Values: document, presentation, spreadsheet, diagram, website
 
 ### Asset Type
-- Example values:
+- Example values: (format: name / asset category)
      - Google Doc/doc
      - html/doc
      - rtf/doc
@@ -19,7 +19,16 @@
      - figma/diagram
      - Miro/diagram
 
-### Asset Group
+### Asset Group - Topic of related documents, each document is a section / Sections of a topic/subject (assets)
+TODO: improve below examples to reflect Bonnie's deeper understanding
+Asset Group: "How to Cook Bacon".   
+    tutorial.htm (primary) >==< recipe, how to, tutorial (purposes, called "asset types")
+    intro.htm >==< 
+    how_to_install.htm
+
+  - Intro
+  - How to Install
+
 - Created as needed
 
 ### Organization
